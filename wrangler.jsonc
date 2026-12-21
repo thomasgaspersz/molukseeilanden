@@ -10,12 +10,11 @@
   },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "molukseeilanden" }],
   "observability": { "enabled": true },
-  // Contactformulier: van formulier@ naar hallo@; Email Routing stuurt hallo@ door naar de beheerder.
+  // Contactformulier: van formulier@ naar het geverifieerde adres in het secret CONTACT_TO (staat niet in git).
   "send_email": [
     {
       "name": "EMAIL",
-      "allowed_sender_addresses": ["formulier@molukseeilanden.nl"],
-      "allowed_destination_addresses": ["hallo@molukseeilanden.nl"]
+      "allowed_sender_addresses": ["formulier@molukseeilanden.nl"]
     }
   ],
   // Niet-productie: workers.dev en previews worden niet geïndexeerd (zie next.config.ts en robots.ts).
@@ -27,18 +26,17 @@
       "send_email": [
         {
           "name": "EMAIL",
-          "allowed_sender_addresses": ["formulier@molukseeilanden.nl"],
-          "allowed_destination_addresses": ["hallo@molukseeilanden.nl"]
+          "allowed_sender_addresses": ["formulier@molukseeilanden.nl"]
         }
       ],
-      "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "molukseeilanden" }]
-      // Custom domains pas toevoegen na goedkeuring van de eigenaar (zie docs/DEPLOYMENT.md):
-      // "routes": [
-      //   { "pattern": "molukseeilanden.nl", "custom_domain": true },
-      //   { "pattern": "www.molukseeilanden.nl", "custom_domain": true },
-      //   { "pattern": "malukuislands.nl", "custom_domain": true },
-      //   { "pattern": "www.malukuislands.nl", "custom_domain": true }
-      // ]
+      "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "molukseeilanden" }],
+      // Goedgekeurd door de eigenaar op 21 december 2026. Alles behalve het hoofddomein verwijst door (next.config.ts).
+      "routes": [
+        { "pattern": "molukseeilanden.nl", "custom_domain": true },
+        { "pattern": "www.molukseeilanden.nl", "custom_domain": true },
+        { "pattern": "malukuislands.nl", "custom_domain": true },
+        { "pattern": "www.malukuislands.nl", "custom_domain": true }
+      ]
     }
   }
 }

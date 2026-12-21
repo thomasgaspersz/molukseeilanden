@@ -2,10 +2,8 @@ import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { site } from "@/lib/site";
 import { validateContact } from "@/lib/contact/schema";
 
-/** Afzender: moet een adres op een voor Email Sending geactiveerd domein zijn (zie wrangler.jsonc). */
+/** Afzender: moet een adres op een domein met Email Routing zijn (zie wrangler.jsonc). */
 const FROM = { email: "formulier@molukseeilanden.nl", name: "Molukseeilanden.nl contactformulier" };
-/** Ontvanger: het publieke adres; Cloudflare Email Routing stuurt dit door naar de beheerder. */
-const TO = site.email;
 /** Minimale invultijd; snellere inzendingen zijn vrijwel altijd bots. */
 const MIN_FILL_MS = 3000;
 
@@ -33,8 +31,9 @@ export async function POST(request: Request) {
   if (data.website || Date.now() - data.startedAt < MIN_FILL_MS) return json({ ok: true });
 
   const { env } = await getCloudflareContext({ async: true });
-  if (!env.EMAIL) {
-    console.error("[contact] send_email-binding EMAIL ontbreekt");
+  // Ontvanger: een bij Email Routing geverifieerd adres, als secret ingesteld zodat het niet in de repo staat.
+  if (!env.EMAIL || !env.CONTACT_TO) {
+    console.error("[contact] binding EMAIL of secret CONTACT_TO ontbreekt");
     return json({ ok: false, error: "Het formulier is tijdelijk niet beschikbaar. Mail ons direct op " + site.email + "." }, 503);
   }
 
@@ -43,7 +42,7 @@ export async function POST(request: Request) {
 
   try {
     await env.EMAIL.send({
-      to: TO,
+      to: env.CONTACT_TO,
       from: FROM,
       replyTo: data.email,
       subject: `[Molukseeilanden.nl] ${data.topic} — ${data.name}`,
