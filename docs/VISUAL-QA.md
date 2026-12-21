@@ -57,3 +57,6 @@ Favicon.ico (16/32/48), Apple-icoon (180, vierkant) en webmanifest met maskable 
 
 ## Ronde 12
 Drie artikelen over bekende adressen (Banda Neira, duikresorts, Ora en Kei) met eigen sfeerbeeld; elk artikel meldt dat de foto geen opname van die adressen is.
+
+## Ronde 13
+Artikel over de Molukse rootsreis met sfeerbeeld van een dorpsstraat.

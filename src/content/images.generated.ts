@@ -78,6 +78,19 @@ export const imageManifest = {
     ],
     "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoYAA0APu1kqU2ppaOiMAgBMB2JbACw7CIcgG8JFR0IHDmj4IluAAD+W+rzfUNkfB/0NRCBqD68y1C9nx9BN3VI6ClVBS4mLDQUpTVEE46DL4NXZdRknHM8v2v9qYZ+FonwH8I4fpyeBuM2oGZlDwtsYvueZEwTT3rcFJ/TSpXlFtpPIPD0esQEoU/3qnDzUC8ubHpCs5x0BAy9qeSgErQA"
   },
+  "dorp": {
+    "hash": "7cf0b45d",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JQBadA4zSpCYqtSF7TAAA995ILA8jXG24fvy7u1Z3stvnKbxm8NLz08WJa1VJSR5OcdWEIX/adASIgeq9mDVOeXu18Cd+OCm214sJLZVou7Rpw28+3lP2ru47KNWtukv1726ibEoJ3ErntDcJPApBTnAyuYiu34Kp6MvqSXYhyxk7FoAAAA=="
+  },
   "duiken-ambon": {
     "hash": "f19b7187",
     "width": 2720,

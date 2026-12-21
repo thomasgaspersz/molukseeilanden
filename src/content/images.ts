@@ -39,6 +39,7 @@ export const imageMeta: Record<ImageName, { alt: string; focus?: string }> = {
   "banda-veranda": { alt: "Witte veranda met teakhouten stoelen en uitzicht over een haventje op een groene vulkaan" },
   "duikresort": { alt: "Houten steiger met een duikboot en duikflessen, met bungalows tussen de palmen op de achtergrond" },
   "strandhuisje": { alt: "Houten strandhuisje met veranda en hangmat op een wit strand onder palmen" },
+  dorp: { alt: "Rustige dorpsstraat met witte huizen, kruidnagels die op matten drogen, een kerktoren en de zee aan het eind" },
 };
 
 export type ImageData = (typeof imageManifest)[ImageName] & { name: ImageName; alt: string; focus?: string };

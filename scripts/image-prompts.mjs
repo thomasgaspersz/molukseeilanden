@@ -176,4 +176,8 @@ export const images = {
     aspectRatio: "16:9",
     prompt: "A simple charming wooden beach cottage with a veranda, cream linen curtains, a hammock and two rattan chairs, directly on a wide beach of powder-white sand under coconut palms, flat calm turquoise sea, late afternoon golden light. No people." + BOHO,
   },
+  dorp: {
+    aspectRatio: "16:9",
+    prompt: "A peaceful Moluccan coastal village street in morning sun: low whitewashed houses with tin roofs and small flower gardens, cloves drying on woven mats in front of a house, a simple white church tower, palms and breadfruit trees, a glimpse of a turquoise bay and a green island at the end of the street. No people.",
+  },
 };
