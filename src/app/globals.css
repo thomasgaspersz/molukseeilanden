@@ -10,8 +10,8 @@
   --color-sun: #fdd34f;
   --color-coral: #ef7c61;
   --color-coral-hover: #f59079;
-  /* Zeeblauwgroen voor "Eilanden" in het logo: 4,6:1 op cream. */
-  --color-reef: #12797c;
+  /* Koraalrood voor "Eilanden" in het logo: 3,7:1 op cream. */
+  --color-reef: #d94f33;
   --color-clay: #a93f27;
   --color-line: #dccfc1;
   --font-sans: var(--font-figtree), system-ui, sans-serif;

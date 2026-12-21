@@ -35,3 +35,6 @@ Tweede kleurthema "oceaan" toegevoegd (`NEXT_PUBLIC_THEME=oceaan` tijdens de bui
 | Keuzelijst bij "Waarheen?" oogde als standaard browserlijst | eigen lijst met foto en regio, ook voor "Met wie?"; volledig met toetsenbord te bedienen |
 | Vijf foto's van matige kwaliteit (korrel, vervormde armen en details) | opnieuw gemaakt zonder uitsnede uit het ontwerp |
 | Foto's niet overal in dezelfde stijl | eilanden, vervoer, eten en artikelen in één boho-stijl |
+
+## Ronde 7
+Logo: "Eilanden" op verzoek terug naar koraalrood (3,7:1 op cream, groot en vet), hoofdletter blijft.
