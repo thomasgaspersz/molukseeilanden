@@ -51,3 +51,6 @@ Lettertype van het logo terug naar Figtree vet met hoofdletter E; alleen de kleu
 
 ## Ronde 10
 Acht artikelen over duikplekken en locaties, elk met een eigen beeld. Eerste beeld bij Halmahera afgekeurd (boot hing onder water) en opnieuw gemaakt.
+
+## Ronde 11
+Favicon.ico (16/32/48), Apple-icoon (180, vierkant) en webmanifest met maskable icoon toegevoegd, gemaakt van icon.svg.
