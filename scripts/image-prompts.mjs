@@ -164,4 +164,16 @@ export const images = {
     aspectRatio: "16:9",
     prompt: "A quiet coastal road on a green volcanic island with black lava rocks by the sea, one cream retro scooter without brand name parked beside a small whitewashed roadside coffee terrace with rattan stools and a fringed parasol, across the strait a perfectly cone-shaped green volcano island and a smaller island in front of it, late afternoon sun. No people." + BOHO,
   },
+  "banda-veranda": {
+    aspectRatio: "16:9",
+    prompt: "The wide whitewashed veranda of a restored colonial-era house with tall white columns, a terracotta tiled floor, antique teak planters chairs with cream linen cushions, rattan pendant lamp and potted palms, looking out over a small harbour to a steep green volcanic cone across the water, morning sun. No people." + BOHO,
+  },
+  "duikresort": {
+    aspectRatio: "16:9",
+    prompt: "A small eco dive resort at dawn: a long simple wooden jetty over calm clear turquoise water with a wooden dive boat moored at the end, dive tanks in a rack, a few thatched wooden bungalows with cream curtains among palms on the shore, forested hills behind. No people." + BOHO,
+  },
+  "strandhuisje": {
+    aspectRatio: "16:9",
+    prompt: "A simple charming wooden beach cottage with a veranda, cream linen curtains, a hammock and two rattan chairs, directly on a wide beach of powder-white sand under coconut palms, flat calm turquoise sea, late afternoon golden light. No people." + BOHO,
+  },
 };

@@ -52,6 +52,19 @@ export const imageManifest = {
     ],
     "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JYwC7M2i0/6BAtDyCtdmaz3o7zUAZy9dnj7Jq0AD+5CSAQUCKw0CnDVamB/sL/wBzro+fCNqCoF9h10PYEh0+yN6u6OX051hjbsd6oU5VdohS+LncrFrE/9xGbj3yrCQsB6bEsdtB4megMw0K7Z8LpRdgHXWpnFttm2jZov4Lf/EKiuYdgNbFrgoIuOHOG1ZSQjxcRQUUdLtbdt9IufbRvhGAAAAA"
   },
+  "banda-veranda": {
+    "hash": "340885ee",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADQAwCdASoYAA0APu1iqU2ppaQiMAgBMB2JZgCdABiT1Kiu8hScHAAA/BbM3JGISZGiRcOc3fLWb7sHN3dYb6dhRjleUro86HoC0v/1QC0xvcLEbMylodY+6XKA+9AuglLqmkN8nQWZ2AXq99rLoYHlpp5dcVufbFocFqEz/hT2QW2ciqZkSgDHu4HL4Pjx6YUwMgM2/+8gAA=="
+  },
   "boot": {
     "hash": "527c051e",
     "width": 2720,
@@ -116,6 +129,19 @@ export const imageManifest = {
       2400
     ],
     "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoYAA0APu1kqU2ppaOiMAgBMB2JbACdAB5/rV/NT36Po/oAAPYeWHZmO3+DSykYfetV1pp0gM7HD+KpX7M5QRRA+9VmkEwjx/dHXD0OvWpcvnqFfUh51EIrxtcPYsZ95d80UgbnyFfTp8wdVojCJOND5u69egPXytNDdAAA"
+  },
+  "duikresort": {
+    "hash": "5449bcb7",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOgA6Sa5gcbiZzy8za0AAD+vGVuOTdj+g8zc1jY6n0ITQHYau9VqTxObCY1OBByJ0bLM3s9VCu8i/fonljIsJ+4ncrMNowCPFxmekj7T709e5rjUJA78iqVSYP3TFwy8a3RLVsWaDQA"
   },
   "experiences": {
     "hash": "48482a89",
@@ -363,6 +389,19 @@ export const imageManifest = {
       2400
     ],
     "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JZACdAB6JJL5c3Zb5h3BgAAD+0DjvdxoFRF6xkyuDkX4Q2NJicI9MSP5JTkyZcl8hp8fg09h2sqVldh0CBPb340JbCk8xVS8JimJpXliV6AZisfbzJra1sO03V4ttnSK+wJS5dSPdJ0AA"
+  },
+  "strandhuisje": {
+    "hash": "f4897cae",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYgCdAywBlEEBSB2Gi1/oX2WwAP496Kv7xQ4pTGJmLj2xzYrEIfnB4GQf6SEWwucR7dSgSUteP4bvooz7d8qB8kINS6913fLbgrtRk4T9xCLkdMnJzOCoGZFqdBueOMaT7OBABjOTPw33m03+DWcSnKXbYRMJiyWUhgAA"
   },
   "tafel": {
     "hash": "0db2df6d",

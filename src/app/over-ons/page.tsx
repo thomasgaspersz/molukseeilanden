@@ -11,8 +11,8 @@ export default function Page() {
     <>
       <PageHero crumbs={[{ label: "Over deze site" }]} title="Meer dan een mooi strand." lead="Molukseeilanden.nl laat zien hoe veelzijdig de Molukken zijn, en helpt je er goed voorbereid heen." />
       <div className="wrap prose-page pt-10 lg:pt-14">
-        <h2>Een bijzondere band</h2>
-        <p>Nederland en de Molukken delen een lange geschiedenis. Die is niet altijd mooi. We vertellen daarom over de stranden én over wat er is gebeurd.</p>
+        <h2>Waar het hier om draait</h2>
+        <p>De mooiste plekken en eilanden van de Molukken: witte stranden, heldere baaien, vulkanen en het leven aan zee. Zo vind je het eiland dat bij je past.</p>
         <h2>Wat je hier vindt</h2>
         <p>Inspiratie en praktische reisinformatie per eiland. Online boeken kan nog niet. Controleer vertrektijden, visumregels en veiligheid altijd bij de officiële bron.</p>
         <h2>Over de beelden</h2>

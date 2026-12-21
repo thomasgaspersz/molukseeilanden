@@ -54,3 +54,6 @@ Acht artikelen over duikplekken en locaties, elk met een eigen beeld. Eerste bee
 
 ## Ronde 11
 Favicon.ico (16/32/48), Apple-icoon (180, vierkant) en webmanifest met maskable icoon toegevoegd, gemaakt van icon.svg.
+
+## Ronde 12
+Drie artikelen over bekende adressen (Banda Neira, duikresorts, Ora en Kei) met eigen sfeerbeeld; elk artikel meldt dat de foto geen opname van die adressen is.

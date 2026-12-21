@@ -36,6 +36,9 @@ export const imageMeta: Record<ImageName, { alt: string; focus?: string }> = {
   "sawai": { alt: "Rotan stoel op het houten terras van een paalhuisje boven een groene baai met kalkrotsen" },
   "kei-lagune": { alt: "Houten boot met twee reizigers in een turquoise lagune tussen begroeide rotsen" },
   "ternate-kustweg": { alt: "Crèmekleurige scooter bij een wit koffietentje langs een kustweg, met een vulkaaneiland aan de overkant" },
+  "banda-veranda": { alt: "Witte veranda met teakhouten stoelen en uitzicht over een haventje op een groene vulkaan" },
+  "duikresort": { alt: "Houten steiger met een duikboot en duikflessen, met bungalows tussen de palmen op de achtergrond" },
+  "strandhuisje": { alt: "Houten strandhuisje met veranda en hangmat op een wit strand onder palmen" },
 };
 
 export type ImageData = (typeof imageManifest)[ImageName] & { name: ImageName; alt: string; focus?: string };
