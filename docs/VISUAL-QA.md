@@ -45,3 +45,6 @@ Logo: "Eilanden" op verzoek terug naar koraalrood (3,7:1 op cream, groot en vet)
 | Nieuw woordmerk gekozen (optie 02) | "Molukse" vet, "eilanden" in de schuine serif en in #ef7c61 (2,4:1 op cream; logo's zijn uitgezonderd van de contrasteis); zon blijft, golven ook in #ef7c61 (header, footer en favicon) |
 | Breder dan 1800 px: monsterablad zweeft los | daar verborgen |
 | Breder dan 2200 px: hoofd in de herofoto afgesneden | brandpunt per breedte; op 3440 px blijft het gezicht vrij, het haar raakt de rand |
+
+## Ronde 9
+Lettertype van het logo terug naar Figtree vet met hoofdletter E; alleen de kleur #ef7c61 (letters en golven) blijft van ronde 8.

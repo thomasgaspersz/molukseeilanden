@@ -7,17 +7,13 @@ export function LogoMark({ className = "" }: { className?: string }) {
   );
 }
 
-/** Logo (keuze eigenaar): zon met koralen golven, "Molukse" vet en "eilanden" in de schuine serif en in koraal (#ef7c61). */
+/** Logo (keuze eigenaar): zon met koralen golven en "Eilanden" in koraal (#ef7c61). */
 export function Logo() {
   return (
-    <span className="flex items-center gap-[min(0.55rem,2.2vw)]">
-      <LogoMark className="h-[min(2.1rem,8.4vw)] w-auto shrink-0 lg:h-[calc(var(--u)*47)]" />
-      <span className="relative top-[0.08em] text-[min(1.45rem,5.5vw)] leading-none font-black tracking-[-0.045em] whitespace-nowrap lg:text-[max(1.3rem,calc(var(--u)*41))]">
-        Molukse
-        <span className="ml-[0.03em] font-serif text-[1.14em] font-medium tracking-[-0.035em] italic">
-          <span data-logotype className="text-coral">eilanden</span>
-          <span className="text-[0.62em]">.nl</span>
-        </span>
+    <span className="flex items-center gap-2">
+      <LogoMark className="h-[min(2.25rem,9vw)] w-auto shrink-0 lg:h-[calc(var(--u)*49)]" />
+      <span className="text-[min(1.4rem,5.6vw)] leading-none font-extrabold tracking-[-0.04em] lg:text-[max(1.3rem,calc(var(--u)*40))]">
+        Molukse<span data-logotype className="text-coral">Eilanden</span><span className="text-[0.62em] tracking-[-0.02em]">.nl</span>
       </span>
     </span>
   );
