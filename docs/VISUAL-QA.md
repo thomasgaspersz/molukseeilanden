@@ -38,3 +38,10 @@ Tweede kleurthema "oceaan" toegevoegd (`NEXT_PUBLIC_THEME=oceaan` tijdens de bui
 
 ## Ronde 7
 Logo: "Eilanden" op verzoek terug naar koraalrood (3,7:1 op cream, groot en vet), hoofdletter blijft.
+
+## Ronde 8
+| Bevinding | Oplossing |
+|---|---|
+| Nieuw woordmerk gekozen (optie 02) | "Molukse" vet, "eilanden" in de schuine serif en in #ef7c61 (2,4:1 op cream; logo's zijn uitgezonderd van de contrasteis); zon blijft, golven ook in #ef7c61 (header, footer en favicon) |
+| Breder dan 1800 px: monsterablad zweeft los | daar verborgen |
+| Breder dan 2200 px: hoofd in de herofoto afgesneden | brandpunt per breedte; op 3440 px blijft het gezicht vrij, het haar raakt de rand |

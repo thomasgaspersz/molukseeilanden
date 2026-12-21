@@ -30,7 +30,7 @@ export default function Home() {
     <>
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-media">
-          <Picture name="hero" fill priority sizes="(min-width: 1024px) 100vw, 1700px" />
+          <Picture name="hero" fill priority sizes="(min-width: 1024px) 100vw, 1700px" imgClassName="min-[2200px]:object-[72%_30%]! min-[3000px]:object-[72%_40%]!" />
         </div>
         <div className="hero-copy on-dark">
           <p className="eyebrow">Indonesië <span aria-hidden="true" className="mx-1.5">·</span> Molukse eilanden</p>
@@ -54,7 +54,7 @@ export default function Home() {
           <p className="mt-4 max-w-[27ch] text-lg leading-snug lg:text-[max(0.95rem,calc(var(--u)*17))]">Van verborgen stranden tot bijzondere plekken om te verblijven.</p>
           <Link href="/eilanden" className="textlink mt-2 whitespace-nowrap xl:ml-[calc(var(--u)*52)] lg:text-[max(0.95rem,calc(var(--u)*16.5))]"><span>Ontdek alle eilanden</span><ArrowRight /></Link>
         </div>
-        <Monstera className="pointer-events-none absolute bottom-[calc(var(--u)*-52)] left-[calc(var(--u)*-70)] hidden w-[calc(var(--u)*140)] rotate-[24deg] text-coral xl:block min-[1801px]:hidden" />
+        <Monstera className="pointer-events-none absolute bottom-[calc(var(--u)*-52)] left-[calc(var(--u)*-70)] hidden w-[calc(var(--u)*140)] rotate-[24deg] text-coral xl:max-[1800px]:block" />
         <div className="edit-tiles">
           <Tile large href="/verblijven" image="verblijven" label="Boutique stays" title={"Stay somewhere\nspecial."} />
           <div className="edit-rows">

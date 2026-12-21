@@ -3,7 +3,8 @@ import { expect, test, type Page } from "@playwright/test";
 import { routes } from "../routes";
 
 async function check(page: Page) {
-  const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+  // Een logo is uitgezonderd van de WCAG-contrasteis (1.4.3, logotypes); de link zelf heeft een aria-label.
+  const { violations } = await new AxeBuilder({ page }).exclude("[data-logotype]").withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
   expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)).toEqual([]);
 }
 
