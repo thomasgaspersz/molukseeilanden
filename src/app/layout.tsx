@@ -18,11 +18,14 @@ export const metadata: Metadata = {
   applicationName: site.name,
 };
 
-export const viewport: Viewport = { themeColor: "#f9f1e9", colorScheme: "light" };
+/** Kleurthema, gekozen tijdens de build. Standaard licht; "oceaan" is diepblauw met lime. */
+const theme = process.env.NEXT_PUBLIC_THEME === "oceaan" ? "oceaan" : "licht";
+
+export const viewport: Viewport = { themeColor: theme === "oceaan" ? "#00313d" : "#f9f1e9", colorScheme: "light" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="nl" data-scroll-behavior="smooth" className={`${figtree.variable} ${interTight.variable} ${newsreader.variable} scroll-pt-24 antialiased`}>
+    <html lang="nl" data-theme={theme} data-scroll-behavior="smooth" className={`${figtree.variable} ${interTight.variable} ${newsreader.variable} scroll-pt-24 antialiased`}>
       <body className="flex min-h-svh flex-col">
         <a href="#inhoud" className="sr-only rounded-xl bg-sun px-5 py-3 font-bold focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60]">
           Direct naar de inhoud

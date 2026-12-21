@@ -15,7 +15,7 @@ export const Brush = ({ className }: P) => (
 
 /** Monsterablad: hartvorm met insnijdingen via een masker, zodat elke achtergrond erdoorheen schijnt. */
 export const Monstera = ({ className }: P) => (
-  <svg viewBox="0 0 200 220" aria-hidden="true" className={className}>
+  <svg viewBox="0 0 200 220" aria-hidden="true" className={`monstera ${className}`}>
     <mask id="monstera-slits">
       <rect width="200" height="220" fill="#fff" />
       <g fill="none" stroke="#000" strokeWidth="8" strokeLinecap="round">

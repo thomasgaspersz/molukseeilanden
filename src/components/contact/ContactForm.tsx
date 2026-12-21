@@ -145,7 +145,7 @@ export function ContactForm({ initialTopic }: { initialTopic?: ContactTopic }) {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="group mt-6 inline-flex min-h-12 items-center gap-3 rounded-2xl bg-coral px-7 text-lg font-bold text-ink transition-colors hover:bg-[#f59079] disabled:cursor-wait disabled:opacity-70"
+        className="group mt-6 inline-flex min-h-12 items-center gap-3 rounded-2xl bg-coral px-7 text-lg font-bold text-ink transition-colors hover:bg-coral-hover disabled:cursor-wait disabled:opacity-70"
       >
         {status === "sending" ? "Versturen…" : "Verstuur bericht"}
         <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />

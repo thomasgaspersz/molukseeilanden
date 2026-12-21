@@ -24,3 +24,7 @@ Logo met koraalaccent op "eilanden" (3,7:1 op cream). Geen nieuwe bevindingen. E
 
 ## Ronde 4
 Contactpagina toegevoegd. Staartletters in de kop raakten de serifregel: iets meer witruimte in `PageHero`.
+
+## Ronde 5
+Logo: "Eilanden" met hoofdletter en in zeeblauwgroen (4,6:1 op cream), zodat de twee e's niet meer in elkaar overlopen.
+Tweede kleurthema "oceaan" toegevoegd (`NEXT_PUBLIC_THEME=oceaan` tijdens de build). Live staat het crème thema.

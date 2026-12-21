@@ -9,8 +9,9 @@
   --color-moss: #40594f;
   --color-sun: #fdd34f;
   --color-coral: #ef7c61;
-  /* Dieper koraal voor het logo: minstens 3:1 op cream. */
-  --color-reef: #d94f33;
+  --color-coral-hover: #f59079;
+  /* Zeeblauwgroen voor "Eilanden" in het logo: 4,6:1 op cream. */
+  --color-reef: #12797c;
   --color-clay: #a93f27;
   --color-line: #dccfc1;
   --font-sans: var(--font-figtree), system-ui, sans-serif;
@@ -22,6 +23,8 @@
 :root {
   /* Ontwerpeenheid: 1 pixel uit references/homepage.png (1568 px breed), schaalt mee tot 1800 px. */
   --u: calc(min(100vw, 1800px) / 1568);
+  /* Kleur van de verlopen over foto's. */
+  --shade: 3 30 26;
 }
 
 @layer base {
@@ -129,7 +132,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgb(3 32 26 / 0.92) 12%, rgb(3 32 26 / 0.62) 40%, transparent 58%);
+    background: linear-gradient(to top, rgb(var(--shade) / 0.92) 12%, rgb(var(--shade) / 0.62) 40%, transparent 58%);
   }
   .hero-copy {
     padding: min(98vw, 27rem) 1.25rem 1.75rem;
@@ -173,8 +176,8 @@
     }
     .hero-media::after {
       background:
-        linear-gradient(95deg, rgb(3 30 30 / 0.68) 0%, rgb(3 30 30 / 0.46) 30%, transparent 50%),
-        linear-gradient(to bottom, rgb(3 30 30 / 0.12), transparent 30%);
+        linear-gradient(95deg, rgb(var(--shade) / 0.68) 0%, rgb(var(--shade) / 0.46) 30%, transparent 50%),
+        linear-gradient(to bottom, rgb(var(--shade) / 0.12), transparent 30%);
     }
     .hero-copy {
       padding: calc(var(--u) * 40) 0 0 calc(var(--u) * 86 + max(0px, (100vw - 1800px) / 2));
@@ -283,7 +286,7 @@
     transition: background-color 0.2s;
   }
   .search-go:hover {
-    background: #f59079;
+    background: var(--color-coral-hover);
   }
 
   @media (min-width: 40rem) and (max-width: 63.99rem) {
@@ -391,7 +394,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgb(3 30 24 / 0.6), rgb(3 30 24 / 0.04) 52%, rgb(3 30 24 / 0.34));
+    background: linear-gradient(to top, rgb(var(--shade) / 0.6), rgb(var(--shade) / 0.04) 52%, rgb(var(--shade) / 0.34));
   }
   .tile img {
     transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -487,6 +490,65 @@
       bottom: calc(var(--u) * 24);
       font-size: calc(var(--u) * 34);
     }
+  }
+}
+
+/* ---------- Kleurthema "oceaan" (diepblauw met lime) ----------
+   Bouwen met NEXT_PUBLIC_THEME=oceaan. Zelfde indeling en foto's, andere kleuren. */
+[data-theme="oceaan"] {
+  --shade: 0 33 44;
+  --color-cream: #00313d;
+  --color-shell: #07424f;
+  --color-foam: #ffffff;
+  --color-ink: #ffffff;
+  --color-palm: #07424f;
+  --color-moss: #b3cfd2;
+  --color-sun: #d6f818;
+  --color-coral: #d6f818;
+  --color-coral-hover: #e6ff5c;
+  --color-reef: #d6f818;
+  --color-clay: #d6f818;
+  --color-line: #2a6573;
+
+  /* Lichte en limegroene vlakken: donkere tekst. */
+  & :is(.search, .bg-sun, .bg-coral, .bg-foam, .bg-white, a[aria-current="true"]) {
+    --color-cream: #ffffff;
+    --color-shell: #e6f0f1;
+    --color-ink: #00212c;
+    --color-moss: #3c5b64;
+    --color-line: #cfdfe2;
+    color: var(--color-ink);
+  }
+  /* Donkere vlakken met lichte tekst. */
+  & :is(footer, .bg-palm) {
+    --color-ink: #00212c;
+    --color-cream: #ffffff;
+  }
+  & .search-tabs {
+    background: #0c2c37;
+    color: #ffffff;
+  }
+  & .search-tabs::after {
+    background: radial-gradient(circle at 100% 0, transparent 17.5px, #0c2c37 18px);
+  }
+  & .search-tab:hover {
+    background: #17424f;
+  }
+  & .search-tab:has(:checked) {
+    background: var(--color-sun);
+    color: #00212c;
+  }
+  & .search-tab:has(:focus-visible) {
+    outline-color: #ffffff;
+  }
+  & .monstera {
+    color: #0c6675;
+  }
+  & button.bg-cream:hover {
+    color: #00212c;
+  }
+  & .fill-coral {
+    fill: var(--color-sun);
   }
 }
 
