@@ -48,3 +48,6 @@ Logo: "Eilanden" op verzoek terug naar koraalrood (3,7:1 op cream, groot en vet)
 
 ## Ronde 9
 Lettertype van het logo terug naar Figtree vet met hoofdletter E; alleen de kleur #ef7c61 (letters en golven) blijft van ronde 8.
+
+## Ronde 10
+Acht artikelen over duikplekken en locaties, elk met een eigen beeld. Eerste beeld bij Halmahera afgekeurd (boot hing onder water) en opnieuw gemaakt.

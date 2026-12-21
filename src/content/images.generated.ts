@@ -65,6 +65,58 @@ export const imageManifest = {
     ],
     "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoYAA0APu1kqU2ppaOiMAgBMB2JbACw7CIcgG8JFR0IHDmj4IluAAD+W+rzfUNkfB/0NRCBqD68y1C9nx9BN3VI6ClVBS4mLDQUpTVEE46DL4NXZdRknHM8v2v9qYZ+FonwH8I4fpyeBuM2oGZlDwtsYvueZEwTT3rcFJ/TSpXlFtpPIPD0esQEoU/3qnDzUC8ubHpCs5x0BAy9qeSgErQA"
   },
+  "duiken-ambon": {
+    "hash": "f19b7187",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JaACdMoBOAB+AtxHyOSC+x7hPGAD+gwlmikObzQmKrKwUS8tca5EC3oYGvSoQNgHUgeub+z3bAByA0qb9KDNr+Roj5GqMqnRwJTCmuMiAq1qU23BCnpsMvAS9S9zD7F59q1FYBSBGJm63RMfdLXVfZgIgDud3p+LRUEnF9wAAAA=="
+  },
+  "duiken-banda": {
+    "hash": "a3777ce2",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdMoR2WCVf19F/qFSIQAD+goQ2J1OMcz01Dlf6PbSZrDhcp8qfXoJN2d2vHYv2AvZXsOo/n333wimir/aCfNXLUHbf6TWQeseJb1uhv1907RRaP5hv4tekawdfa4MCzj68NXse/kXCgAA="
+  },
+  "duiken-halmahera": {
+    "hash": "49e3d719",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoYAA0APu1iqk4ppaQiMAgBMB2JZgCsEf/gKv3Qm6U6zbOKSgAA/oDVUpw8xLa+d5V8mSPW1U6g/Rt+sgyYXzO7FOdCq4GZ3oRzZki/IV7XHrM4cqXzUuwq1ExICJYl93sEo4RGZJomZBOXRx0MbnC6Uqdb4Azt71Fvp118CdYmqgk4SAA="
+  },
+  "duiken-morotai": {
+    "hash": "941d4dfc",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoYAA0APu1kqU2ppaOiMAgBMB2JbACdAB5/rV/NT36Po/oAAPYeWHZmO3+DSykYfetV1pp0gM7HD+KpX7M5QRRA+9VmkEwjx/dHXD0OvWpcvnqFfUh51EIrxtcPYsZ95d80UgbnyFfTp8wdVojCJOND5u69egPXytNDdAAA"
+  },
   "experiences": {
     "hash": "48482a89",
     "width": 2720,
@@ -143,6 +195,19 @@ export const imageManifest = {
     ],
     "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBQCdASoYABIAPu1kqU2ppaQiMAgBMB2JYwCxH47Dg/80ZaJsjHTmoU5p9i+TT8ouR748aAD+sWNAH62avtX3RldW1Zwn5preTuH6UqrctxBqzG+avpP1gS1V5JeLM78zVuwoa5mVU3HsWb16uOGsZIzdg6gC58QgL/FNR8RglEi9ToQhFfMlFxT2G2DObr4yHWhk2jnWxNSLAAA="
   },
+  "kei-lagune": {
+    "hash": "d836db55",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JQAJwABs9pw693DPMuAD+0GgcYp71fsyBbLB2X5tHu8qn7azNRO9qc6oaWYoDT4Q8IN1h7V+LrojTuVR2/b37OZOsThpSwIY31E4wKeEsls7fggsCtxn3JqJQJn/r1oWh6WjgVJIGY9Fxi+xXPAAA"
+  },
   "koraal": {
     "hash": "c0710b0c",
     "width": 2720,
@@ -155,6 +220,19 @@ export const imageManifest = {
       2400
     ],
     "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JbACdOUAAvEimi+D0lIFv8ADJ4ZCvviDOQ77Ko2y1KwT2My5WY2wKwrpsSKqK6/yPTpKoKJQu5AwZFvHzgJLdwfxGKw2IQxi+Cb1S3DBAAuSnl09Ydo9WOySqg6NSFKXus5AA"
+  },
+  "lease-eilanden": {
+    "hash": "59d199a0",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JQBadA4UJr4kiFlbSAAD+0JYPgihJHBCRebqgP2I/iocQheYXGkuGuskng+2QRaXeoxQaamNBs1I+xbMy2+MjfUBc9ZHIzp4u/hRsq38WOOCF9e+Y2+bztbUYagXCoV3lzrTmU560ZAAA"
   },
   "morotai": {
     "hash": "151252f9",
@@ -207,6 +285,19 @@ export const imageManifest = {
       2336
     ],
     "blur": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAACwBQCdASoYABIAPu1sqlEppaOiqAqpMB2JYwDA3dwLgdLi8tNbIPG0CkE4PDpO9vpsXgGnwwAA/uy/OMVujzqqIYj9w5CtabeEqLdAtjsYbfSJAp2F4atMNpIEVYwz/Q4+uYeK4vWV+erSIKTBzghPUyef66PGgme6htVuYXDthI/iC+IXlzcCIQKZqCCQlDkduNnb8bXUSPKuPFhLEToJRA9WkaA0mcHE8KcWsXGTXufE+FB6ToO9IP/KJvQ9jDOPMiEkWIAAAA=="
+  },
+  "sawai": {
+    "hash": "7c23a537",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBdgBFkOWseTNoraDF7+gAD+P+S5n6omzEv/nUzw3cuNtdctWJeCCVOh0dqSO8QdwKzZMe4INDenxoXVDIVhyqO+oKkY0nTg/7m6ugmFxG8ueBXDZgw0LTplBAlP1yZ0coMfMrJ/tDvo/+2uoAAA"
   },
   "seram": {
     "hash": "688665af",
@@ -298,6 +389,19 @@ export const imageManifest = {
       2336
     ],
     "blur": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAACQBQCdASoYABIAPu1sqlEppaOiqAqpMB2JYwC7IJlgxwxEw1ugLeATZ+tgjXWqNkbCa82tIAD+5eKXSnXpMizbCQRg9l834Gn43VDB1jZTWkHMZlgYCOJlqGB50INts8vPHhiLS0+FiSw6OaPi3wTTc0JlNVQrRODby1eJyZBj1ymLmph6wRRo2R4ArrqEd4qb2IdGjnwTZaqs8/tWe9lHUwQPWeYlHXBrODOudDxBigMELUbzOKTQEe1eNn9YdUE9v+Bc4hUC+z+D/WoCXp5wAAA="
+  },
+  "ternate-kustweg": {
+    "hash": "d3712b73",
+    "width": 2720,
+    "height": 1530,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQAwCdASoYAA0APu1kqU2ppaOiMAgBMB2JQBOgBArr/NE/thd4WnAA+WxppaqoCTq9Zc/tRIV965HsuTH96nPl+mEyU/BWXWWOyhEcEX9iG96Wi4+IlRQGboIrUhraVpE/II8Y3d/rO3oP4130awQWu0DNSHwD2W6Q+aYEu25I5GC4feb8JN9TBwAAAA=="
   },
   "verblijven": {
     "hash": "68190758",

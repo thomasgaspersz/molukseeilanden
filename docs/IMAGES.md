@@ -1,6 +1,6 @@
 # Beelden
 
-Alle 20 beelden zijn AI-gegenereerd met Nano Banana (`gemini-nano-banana-3`). Prompts: `scripts/image-prompts.mjs`.
+Alle beelden zijn AI-gegenereerd met Nano Banana (`gemini-nano-banana-3`). Prompts: `scripts/image-prompts.mjs`.
 De hero en de vijf tegels gebruiken een uitsnede van `references/homepage.png` als referentie. Personen bestaan niet;
 eilandfoto's tonen het type landschap, niet de werkelijke plek.
 

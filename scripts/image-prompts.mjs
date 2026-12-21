@@ -131,4 +131,37 @@ export const images = {
     aspectRatio: "16:9",
     prompt: "Barefoot beach lounge at sunset: low teak tables with candles in glass lanterns, cream floor cushions and rattan poufs on white sand, strings of warm lights between palms, a few adult guests in linen chatting in the mid distance, calm sea and a green volcanic cone island in front of a glowing apricot sky." + BOHO,
   },
+  // ---------- Duikplekken en locaties ----------
+  "duiken-banda": {
+    aspectRatio: "16:9",
+    prompt: "Underwater wide-angle photo, natural blue-turquoise light, realistic equipment and anatomy, no visible brand names. One adult scuba diver in a black wetsuit with tank, regulator and fins hovers horizontally beside a slope of dark volcanic rock densely covered with healthy table corals and small orange and blue reef fish, sun rays from the surface above, open blue water on the left.",
+  },
+  "duiken-ambon": {
+    aspectRatio: "16:9",
+    prompt: "Three adult divers in black wetsuits rolled down to the waist over plain swim shirts sit laughing on the edge of a traditional wooden boat with cream canvas canopy, dive tanks neatly in a teak rack, woven bags and towels, a calm bay with green forested hills behind, warm morning sun." + BOHO,
+  },
+  "duiken-morotai": {
+    aspectRatio: "16:9",
+    prompt: "Underwater wide-angle photo, natural blue-turquoise light, realistic equipment and anatomy, no visible brand names. An old aircraft wreck from the 1940s, fuselage and one wing broken, resting on pale sand and overgrown with soft corals and sponges, a school of silver fish around it, one adult scuba diver at a respectful distance for scale, deep clear blue water, calm and solemn mood. No markings on the aircraft.",
+  },
+  "duiken-halmahera": {
+    aspectRatio: "16:9",
+    prompt: "Underwater wide-angle photo, natural blue-turquoise light, realistic equipment and anatomy, no visible brand names. Shallow tropical coral reef just below the surface at golden late afternoon, hard corals, seagrass and pale sand, small reef fish, sunbeams through the water, only reef and sea, no boats, no people, no sharks.",
+  },
+  "lease-eilanden": {
+    aspectRatio: "16:9",
+    prompt: "A tiny uninhabited island with fine white sand and leaning palms, a simple wooden boat with cream canvas sunshade at the waterline, a linen picnic cloth with fresh coconuts and snorkel masks in the shade, reef visible in shallow turquoise water, larger green island on the horizon. No people." + BOHO,
+  },
+  "sawai": {
+    aspectRatio: "16:9",
+    prompt: "Early morning on the wooden deck of a stilt bungalow above a calm emerald bay, rattan chair with cream cushion, coffee on a teak stool, a wooden ladder into clear water, more thatched stilt huts along the shore, towering jungle-covered limestone cliffs with soft mist. No people." + BOHO,
+  },
+  "kei-lagune": {
+    aspectRatio: "16:9",
+    prompt: "Seen from a slightly raised viewpoint: a wooden boat with cream canvas canopy and two adult travellers in linen glides into a hidden shallow turquoise lagoon between steep limestone rocks covered with green plants, pale sandy bottom visible, bright sun." + BOHO,
+  },
+  "ternate-kustweg": {
+    aspectRatio: "16:9",
+    prompt: "A quiet coastal road on a green volcanic island with black lava rocks by the sea, one cream retro scooter without brand name parked beside a small whitewashed roadside coffee terrace with rattan stools and a fringed parasol, across the strait a perfectly cone-shaped green volcano island and a smaller island in front of it, late afternoon sun. No people." + BOHO,
+  },
 };

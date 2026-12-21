@@ -28,6 +28,14 @@ export const imageMeta: Record<ImageName, { alt: string; focus?: string }> = {
   koraal: { alt: "Houten boot met zonnedoek boven een koraalrif in helder turquoise water, met twee snorkelaars ernaast" },
   stranden: { alt: "Baai met wit zand, een zitplek onder linnen doeken en franjeparasols aan turquoise water" },
   zonsondergang: { alt: "Lage tafels, kussens en lichtslingers op het strand bij zonsondergang, met een vulkaaneiland aan de horizon" },
+  "duiken-banda": { alt: "Duiker zweeft langs een rifhelling vol tafelkoraal en kleine oranje vissen" },
+  "duiken-ambon": { alt: "Drie lachende duikers op de rand van een houten boot in een groene baai" },
+  "duiken-morotai": { alt: "Duiker bij een begroeid vliegtuigwrak op een zandbodem, met een school zilveren vissen" },
+  "duiken-halmahera": { alt: "Ondiep koraalrif met zeegras en zand, met zonnestralen door het water" },
+  "lease-eilanden": { alt: "Houten boot aan een wit strand met palmen, met kokosnoten en snorkelmaskers op een kleed" },
+  "sawai": { alt: "Rotan stoel op het houten terras van een paalhuisje boven een groene baai met kalkrotsen" },
+  "kei-lagune": { alt: "Houten boot met twee reizigers in een turquoise lagune tussen begroeide rotsen" },
+  "ternate-kustweg": { alt: "Crèmekleurige scooter bij een wit koffietentje langs een kustweg, met een vulkaaneiland aan de overkant" },
 };
 
 export type ImageData = (typeof imageManifest)[ImageName] & { name: ImageName; alt: string; focus?: string };
