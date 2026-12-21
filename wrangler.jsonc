@@ -1,0 +1,44 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "molukseeilanden",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "molukseeilanden" }],
+  "observability": { "enabled": true },
+  // Contactformulier: van formulier@ naar hallo@; Email Routing stuurt hallo@ door naar de beheerder.
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "allowed_sender_addresses": ["formulier@molukseeilanden.nl"],
+      "allowed_destination_addresses": ["hallo@molukseeilanden.nl"]
+    }
+  ],
+  // Niet-productie: workers.dev en previews worden niet geïndexeerd (zie next.config.ts en robots.ts).
+  "vars": { "SITE_ENV": "preview" },
+  "env": {
+    "production": {
+      "name": "molukseeilanden",
+      "vars": { "SITE_ENV": "production" },
+      "send_email": [
+        {
+          "name": "EMAIL",
+          "allowed_sender_addresses": ["formulier@molukseeilanden.nl"],
+          "allowed_destination_addresses": ["hallo@molukseeilanden.nl"]
+        }
+      ],
+      "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "molukseeilanden" }]
+      // Custom domains pas toevoegen na goedkeuring van de eigenaar (zie docs/DEPLOYMENT.md):
+      // "routes": [
+      //   { "pattern": "molukseeilanden.nl", "custom_domain": true },
+      //   { "pattern": "www.molukseeilanden.nl", "custom_domain": true },
+      //   { "pattern": "malukuislands.nl", "custom_domain": true },
+      //   { "pattern": "www.malukuislands.nl", "custom_domain": true }
+      // ]
+    }
+  }
+}

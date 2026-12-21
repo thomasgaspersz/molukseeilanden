@@ -1,0 +1,26 @@
+# Visuele QA
+
+Referentie: `references/homepage.png`. Captures met `npm run test:visual` tegen de Cloudflare-preview.
+
+## Ronde 1
+| Bevinding | Oplossing |
+|---|---|
+| "Find your" werd afgesneden door de grote tegel | kleinere kop |
+| Serifregel in de hero breder dan de kop | maten op elkaar afgestemd, zon en streep verplaatst |
+| Monsterablad over de tekst | nieuw blad, lager geplaatst, alleen vanaf 1280 px |
+| Mobiel: herotekst over het gezicht | hoogte van de foto begrensd |
+| 320 px: menuknop buiten beeld | logo schaalt mee |
+| Mobiele eilandenlijst erg lang | twee kolommen |
+
+## Ronde 2
+| Bevinding | Oplossing |
+|---|---|
+| axe: label van het taalmenu kwam niet overeen met de zichtbare tekst | zichtbare tekst "NL" plus verborgen toelichting |
+| 320 px: zoekpaneel iets te breed | krimpende kolommen, test toegevoegd |
+| E2E: tegels lagen over de datumkiezer, "Klaar" was niet aanklikbaar | hero in hogere laag |
+
+## Ronde 3
+Logo met koraalaccent op "eilanden" (3,7:1 op cream). Geen nieuwe bevindingen. E2E groen in Chromium, mobiel, Firefox en WebKit; axe 22/22.
+
+## Ronde 4
+Contactpagina toegevoegd. Staartletters in de kop raakten de serifregel: iets meer witruimte in `PageHero`.
