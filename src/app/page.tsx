@@ -109,7 +109,7 @@ export default function Home() {
           <Link href="/journal" className="textlink"><span>Lees alle verhalen</span><ArrowRight /></Link>
         </div>
         <div className="mt-12 grid gap-x-5 gap-y-12 md:grid-cols-3">
-          {articles.map((a) => <ArticleCard key={a.slug} article={a} />)}
+          {articles.slice(0, 3).map((a) => <ArticleCard key={a.slug} article={a} />)}
         </div>
       </section>
     </>

@@ -30,28 +30,23 @@ export const images = {
   },
   verblijven: {
     aspectRatio: "4:3",
-    ref: [359, 645, 445, 344],
-    prompt: REF + "A small modern concrete and teak pool villa in a tropical garden, daybed on the terrace, banana plants, turquoise plunge pool in the foreground.",
+    prompt: "A small modern villa of smooth pale concrete and warm teak in a lush tropical garden: covered terrace with a wide daybed with cream linen cushions, slatted teak shutters, a long turquoise plunge pool in the foreground, a few large banana plants and frangipani. Crisp clean architecture photography, calm uncluttered foliage, soft morning light, forested hill behind. No people." + BOHO,
   },
   "slow-mornings": {
     aspectRatio: "16:9",
-    ref: [817, 643, 316, 179],
-    prompt: REF + "An adult man and woman, both with sunglasses and light linen clothes, laughing over iced coffee at an open-air island café. Heads fully in frame.",
+    prompt: "An adult couple in their thirties, Indonesian woman and Indonesian man, in light linen shirts, laughing together over two iced coffees at a teak table of an open-air island café. Medium shot from the front, both heads fully in frame with room above, faces in the right two thirds, turquoise bay and palms softly out of focus behind, natural relaxed hands." + BOHO,
   },
   vervoer: {
     aspectRatio: "21:9",
-    ref: [1142, 645, 396, 178],
-    prompt: REF + "Two adults with helmets ride retro scooters without brand names along a quiet winding coastal road, driving on the left, jungle hills and blue bay behind. The riders are in the right half.",
+    prompt: "Two adults with plain open-face helmets and loose cream linen clothes, long trousers, on two cream-coloured retro scooters without brand names, one with a woven basket, riding side by side slowly on a quiet palm-lined coastal road, seen from the front at a medium distance, full figures and scooters completely in frame in the right half, faces smiling and natural. Turquoise bay and white beach behind, green hills on the left, golden sunlight." + BOHO,
   },
   experiences: {
     aspectRatio: "16:9",
-    ref: [817, 831, 291, 158],
-    prompt: REF + "An adult snorkeller in a dark short-sleeved wetsuit with a diving mask glides through clear turquoise water above a healthy coral reef, sun rays from above. The snorkeller is in the right half.",
+    prompt: "Underwater wide-angle photo of one adult snorkeller in a long-sleeved navy rash guard and swim leggings with mask, snorkel and fins, swimming horizontally and relaxed just below the surface, seen from the side at a distance of several metres, in the right half of the frame. Healthy colourful coral reef with small fish below, clear turquoise water, sun rays from above, anatomically natural pose.",
   },
   "golden-hour": {
     aspectRatio: "21:9",
-    ref: [1118, 833, 419, 157],
-    prompt: REF + "Four adult friends in light summer clothes at a wooden beach table with drinks at sunset, calm sea and pink-orange sky.",
+    prompt: "Four adult friends in light linen summer clothes sitting around a simple teak table on a beach at sunset, talking and laughing, glasses with iced drinks and a plate of grilled fish on the table. Seen from a few metres away so all four are complete and clearly separated, each with natural arms and hands. Calm sea, a green volcanic cone island on the horizon, soft pink and orange sky." + BOHO,
   },
   // ---------- Eilanden: sfeerbeelden van het type landschap ----------
   ambon: {
@@ -60,11 +55,11 @@ export const images = {
   },
   banda: {
     aspectRatio: "4:3",
-    prompt: "A small perfectly cone-shaped green volcano island rising from a calm deep blue strait, seen from the water's edge, a traditional narrow Indonesian longboat in the foreground, clear shallow water with coral, late afternoon light.",
+    prompt: "A whitewashed waterfront terrace with a low cream linen daybed, rattan pendant lamp, terracotta pots and a small teak table with iced drinks, looking straight across a narrow calm deep blue strait at one perfectly cone-shaped green volcano island close by, a traditional wooden boat on the water, golden late afternoon light. No people." + BOHO,
   },
   kei: {
     aspectRatio: "4:3",
-    prompt: "An endless, almost empty beach with extremely fine powder-white sand, very shallow pale turquoise water, leaning coconut palms and a single wooden outrigger boat, bright midday light, eastern Indonesia.",
+    prompt: "An endless almost empty beach with extremely fine powder-white sand and very shallow pale turquoise water, in the foreground one cream fringed parasol, a woven rug with linen cushions and a straw hat, leaning coconut palms and a wooden outrigger boat further along, bright sun." + BOHO,
   },
   saparua: {
     aspectRatio: "4:3",
@@ -89,15 +84,15 @@ export const images = {
   // ---------- Praktisch en journal ----------
   boot: {
     aspectRatio: "16:9",
-    prompt: "View from the bow of a traditional wooden Indonesian passenger boat heading to green volcanic islands over a calm blue sea, an adult traveller in a linen shirt seen from behind with a canvas backpack, warm light.",
+    prompt: "An adult woman in a loose cream linen shirt and trousers and a straw hat sits relaxed on cream cushions on the bow of a beautiful traditional wooden boat with a cream canvas sunshade, seen from behind, sailing towards green volcanic islands over calm turquoise water, warm light." + BOHO,
   },
   nootmuskaat: {
     aspectRatio: "4:3",
-    prompt: "Close-up of freshly opened yellow nutmeg fruits showing the dark seed wrapped in bright red mace, in a woven basket on weathered wood, a few green leaves, soft window light.",
+    prompt: "Styled still life: freshly opened yellow nutmeg fruits with the dark seed wrapped in bright red mace in a shallow handmade cream ceramic bowl on natural linen, a few green leaves, a terracotta vase, white textured plaster wall behind, soft sunlight with palm shadows. No people." + BOHO,
   },
   tafel: {
     aspectRatio: "4:3",
-    prompt: "Overhead view of a shared Moluccan lunch on a wooden table: grilled fish with fresh sambal colo-colo with lime, tomato and chilli, papeda sago porridge, yellow fish soup, steamed greens, banana leaf, hands of two people reaching in, dappled sunlight.",
+    prompt: "Overhead view of a stylish long-lunch table by the sea: whole grilled fish on banana leaf with fresh tomato, lime and chilli sambal, a bowl of translucent sago porridge, yellow fish soup, greens and tropical fruit, on handmade cream ceramics with natural linen napkins and rattan placemats on pale weathered teak, hands of two adults reaching in naturally, dappled palm shade." + BOHO,
   },
   strandclub: {
     aspectRatio: "21:9",
@@ -110,5 +105,30 @@ export const images = {
   ontbijt: {
     aspectRatio: "4:3",
     prompt: "Floating-free terrace breakfast on a teak table beside a pool: tropical fruit, pancakes, coffee, fresh coconut, linen napkins, straw hat, hard morning sun with palm shadows, sea in the background. No people." + BOHO,
+  },
+  // ---------- Artikelen ----------
+  archipel: {
+    aspectRatio: "16:9",
+    prompt: "View from a high whitewashed terrace with a cream linen lounge sofa, rattan stool, terracotta pots and bougainvillea over a wide panorama of scattered green volcanic islands with pale reefs and white sandbanks in a blue tropical sea, bright morning light. No people." + BOHO,
+  },
+  aankomst: {
+    aspectRatio: "16:9",
+    prompt: "An adult couple in light linen clothes with straw hat and woven weekend bags walks from behind along a simple wooden jetty towards a white sand beach with a thatched whitewashed beach pavilion, palms and green volcanic hills, clear turquoise water on both sides, sunny." + BOHO,
+  },
+  haven: {
+    aspectRatio: "16:9",
+    prompt: "A beautiful traditional wooden island-hopping boat with cream canvas canopy, linen cushions and rattan details moored in shallow turquoise water beside a tiny white sandbank island with palms, four adult friends in linen clothes stepping ashore, more green islands on the horizon, sunny." + BOHO,
+  },
+  koraal: {
+    aspectRatio: "16:9",
+    prompt: "Drone view of an elegant wooden boat with a cream canvas sunshade anchored in crystal clear turquoise water above a visible coral reef, two adult snorkellers in long-sleeved swim shirts floating nearby, white sandbank at the edge, bright sun." + BOHO,
+  },
+  stranden: {
+    aspectRatio: "16:9",
+    prompt: "A dreamy secluded white sand cove with turquoise water between green rocky headlands, a driftwood and cream canvas shade structure with linen floor cushions, fringed parasols, woven lanterns and a low teak table with fresh coconuts, palms above, one adult couple in linen walking along the waterline far away, bright sun." + BOHO,
+  },
+  zonsondergang: {
+    aspectRatio: "16:9",
+    prompt: "Barefoot beach lounge at sunset: low teak tables with candles in glass lanterns, cream floor cushions and rattan poufs on white sand, strings of warm lights between palms, a few adult guests in linen chatting in the mid distance, calm sea and a green volcanic cone island in front of a glowing apricot sky." + BOHO,
   },
 };

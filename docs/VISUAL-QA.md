@@ -28,3 +28,10 @@ Contactpagina toegevoegd. Staartletters in de kop raakten de serifregel: iets me
 ## Ronde 5
 Logo: "Eilanden" met hoofdletter en in zeeblauwgroen (4,6:1 op cream), zodat de twee e's niet meer in elkaar overlopen.
 Tweede kleurthema "oceaan" toegevoegd (`NEXT_PUBLIC_THEME=oceaan` tijdens de build). Live staat het crème thema.
+
+## Ronde 6
+| Bevinding | Oplossing |
+|---|---|
+| Keuzelijst bij "Waarheen?" oogde als standaard browserlijst | eigen lijst met foto en regio, ook voor "Met wie?"; volledig met toetsenbord te bedienen |
+| Vijf foto's van matige kwaliteit (korrel, vervormde armen en details) | opnieuw gemaakt zonder uitsnede uit het ontwerp |
+| Foto's niet overal in dezelfde stijl | eilanden, vervoer, eten en artikelen in één boho-stijl |

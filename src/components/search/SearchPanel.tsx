@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Bed, Calendar, ChevronDown, House, People, Pin, Scooter, Sun } from "@/components/ui/Icons";
 import { islands } from "@/content/islands";
 import { formatDate } from "@/lib/site";
+import { FieldSelect, type FieldOption } from "./FieldSelect";
 
 const tabs = [
   { id: "verblijven", label: "Verblijven", icon: Bed, path: "/verblijven" },
@@ -13,6 +14,12 @@ const tabs = [
   { id: "scooter", label: "Scooters", icon: Scooter, path: "/vervoer" },
   { id: "experiences", label: "Experiences", icon: Sun, path: "/experiences" },
 ] as const;
+
+const islandOptions: FieldOption[] = [
+  { value: "", label: "Alle eilanden", hint: "Ik weet het nog niet", image: "archipel" },
+  ...islands.map((i) => ({ value: i.slug, label: i.name, hint: i.region, image: i.image })),
+];
+const travellerOptions: FieldOption[] = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({ value: String(n), label: n === 1 ? "1 reiziger" : `${n} reizigers` }));
 
 const iconCls = "h-8 w-auto max-w-10 stroke-[1.4] lg:h-[calc(var(--u)*36)] lg:max-w-none";
 const valueCls = "text-base lg:text-[max(0.9rem,calc(var(--u)*17))]";
@@ -75,21 +82,19 @@ export function SearchPanel() {
       </fieldset>
       <div className="search-body">
         <div className="search-fields">
-          <label className="search-field">
+          <div className="search-field">
             <Pin className={iconCls} />
-            <span className="min-w-0">
-              <span className={labelCls}>Waarheen?</span>
-              <span className="flex items-center gap-1">
-                <select name="eiland" defaultValue="" className={valueCls}>
-                  <option value="">Kies jouw eiland</option>
-                  {islands.map((i) => (
-                    <option key={i.slug} value={i.slug}>{i.name}</option>
-                  ))}
-                </select>
-                <ChevronDown className="h-4 w-4 shrink-0" />
-              </span>
-            </span>
-          </label>
+            <FieldSelect
+              name="eiland"
+              label="Waarheen?"
+              options={islandOptions}
+              initial=""
+              placeholder="Kies jouw eiland"
+              labelClassName={labelCls}
+              valueClassName={valueCls}
+              panelClassName="w-full sm:w-[34rem] sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-5"
+            />
+          </div>
           <div ref={dates} className="search-field">
             <Calendar className={iconCls} />
             <button
@@ -139,20 +144,18 @@ export function SearchPanel() {
               </div>
             )}
           </div>
-          <label className="search-field">
+          <div className="search-field">
             <People className={iconCls} />
-            <span className="min-w-0">
-              <span className={labelCls}>Met wie?</span>
-              <span className="flex items-center gap-1">
-                <select name="reizigers" defaultValue="2" className={valueCls}>
-                  {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
-                    <option key={n} value={n}>{n === 1 ? "1 reiziger" : `${n} reizigers`}</option>
-                  ))}
-                </select>
-                <ChevronDown className="h-4 w-4 shrink-0" />
-              </span>
-            </span>
-          </label>
+            <FieldSelect
+              name="reizigers"
+              label="Met wie?"
+              options={travellerOptions}
+              initial="2"
+              labelClassName={labelCls}
+              valueClassName={valueCls}
+              panelClassName="w-full min-w-56"
+            />
+          </div>
           <button type="submit" className="search-go">
             Let’s go <ArrowRight className="h-7 w-7 lg:h-[calc(var(--u)*32)] lg:w-auto" />
           </button>

@@ -2,6 +2,8 @@
 
 - Ontwerp: `references/homepage.png` is goedgekeurd. In `globals.css` is `--u` één pixel uit dat ontwerp (1568 px breed).
 - Sfeer: Bali/Ibiza boho-chic in een herkenbaar Moluks landschap. Geen Balinese tempels of rijstterrassen.
+- Bali en Ibiza zijn alleen richting voor beeld en sfeer: noem ze nergens op de site.
+- Journal: vooral mooie plekken en eilandleven (stranden, slapen aan zee, zonsondergang).
 - Stack: Next.js 16, React 19, TypeScript strict, Tailwind 4, OpenNext Cloudflare, Playwright + axe. Lees bij twijfel `node_modules/next/dist/docs/`.
 - Copy in natuurlijk Nederlands; korte Engelse koppen zoals in het ontwerp mogen.
 - Verzin niets: geen fictieve hotels, prijzen, reviews of aanbieders. Er is nog geen boekingssysteem en dat staat er eerlijk bij.

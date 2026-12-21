@@ -24,18 +24,36 @@ test("mobiel menu sluit met Escape en geeft focus terug", async ({ page, isMobil
 
 test("zoeken: eiland, data en reizigers komen mee naar de resultaten", async ({ page }) => {
   await page.goto("/");
-  await page.getByLabel("Waarheen?").selectOption("banda");
+  await page.getByRole("combobox", { name: "Waarheen?" }).click();
+  await page.getByRole("option", { name: /Banda-eilanden/ }).click();
   await page.getByRole("button", { name: /Wanneer/ }).click();
   await page.getByLabel("Vertrek").fill("2027-10-04");
   await page.getByLabel("Terug").fill("2027-10-18");
   await page.getByRole("button", { name: "Klaar" }).click();
   await expect(page.getByRole("button", { name: /4 okt/ })).toBeFocused();
-  await page.getByLabel("Met wie?").selectOption("4");
+  await page.getByRole("combobox", { name: "Met wie?" }).click();
+  await page.getByRole("option", { name: "4 reizigers" }).click();
   await page.getByRole("button", { name: "Let’s go" }).click();
   await expect(page).toHaveURL(/\/verblijven\?eiland=banda&van=2027-10-04&tot=2027-10-18&reizigers=4/);
   await expect(page.getByRole("status")).toContainText("Banda-eilanden · 4 oktober 2027 – 18 oktober 2027 · 4 reizigers");
   await expect(page.getByRole("heading", { name: "Paalbungalow" })).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Homestay" })).toBeVisible();
+});
+
+test("keuzelijst werkt met het toetsenbord", async ({ page }) => {
+  await page.goto("/");
+  const box = page.getByRole("combobox", { name: "Waarheen?" });
+  await box.focus();
+  await page.keyboard.press("ArrowDown");
+  await expect(page.getByRole("listbox")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("listbox")).toBeHidden();
+  await expect(box).toBeFocused();
+  await page.keyboard.press("k");
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("Enter");
+  await expect(box).toContainText("Saparua & Lease");
+  await expect(page.getByRole("listbox")).toBeHidden();
 });
 
 test("zoektabs sturen naar de juiste pagina", async ({ page }) => {
