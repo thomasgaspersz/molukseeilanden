@@ -176,6 +176,50 @@ export const images = {
     aspectRatio: "16:9",
     prompt: "A simple charming wooden beach cottage with a veranda, cream linen curtains, a hammock and two rattan chairs, directly on a wide beach of powder-white sand under coconut palms, flat calm turquoise sea, late afternoon golden light. No people." + BOHO,
   },
+  "reizen-molukken": {
+    aspectRatio: "16:9",
+    prompt: "Two adult travellers in linen with canvas weekend bags step from a small white speedboat onto a simple wooden jetty of a green tropical island, turquoise water, forested volcanic hills and a small white village behind, bright morning sun." + BOHO,
+  },
+  "vakantie-molukken": {
+    aspectRatio: "16:9",
+    prompt: "A woman in a cream linen dress and straw hat walks barefoot along the waterline of an empty white sand beach under leaning coconut palms, flat calm turquoise sea, small green islands on the horizon, soft late morning light." + BOHO,
+  },
+  eilandhoppen: {
+    aspectRatio: "16:9",
+    prompt: "Seen from the bow of a traditional wooden passenger boat with a cream canvas sun roof, gliding over deep blue water towards a chain of small green volcanic islands, two adult travellers in linen sit on the wooden bench looking ahead, bright sun, a few white clouds." + BOHO,
+  },
+  "hotel-ambon": {
+    aspectRatio: "16:9",
+    prompt: "A calm, light hotel room with white walls, teak furniture, crisp white bed with cream linen throw and rattan headboard, tall glass doors open onto a small balcony overlooking a wide green bay with a hilly coastal town and fishing boats, morning light. No people." + BOHO,
+  },
+  "resort-zee": {
+    aspectRatio: "16:9",
+    prompt: "A small tropical sea resort: a curved row of wooden bungalows on stilts with thatched roofs connected by a wooden boardwalk over shallow emerald water, rattan chairs on the decks, jungle-covered limestone cliffs behind, calm morning light. No people." + BOHO,
+  },
+  "villa-water": {
+    aspectRatio: "16:9",
+    prompt: "The private teak deck of an overwater villa on stilts: a cream linen daybed, a rattan lantern, steps leading straight down into clear turquoise water over a coral reef, mangroves and a small green island nearby, warm late afternoon light. No people." + BOHO,
+  },
+  strandvakantie: {
+    aspectRatio: "16:9",
+    prompt: "Two cream canvas beach chairs and a fringed parasol on a very long, empty beach of powder-white sand, gentle turquoise water lapping, coconut palms leaning over the sand, a woven straw bag and a fresh coconut, golden afternoon light. No people." + BOHO,
+  },
+  "ambon-rotspoort": {
+    aspectRatio: "16:9",
+    prompt: "A dramatic natural limestone rock arch standing in the sea just off a rocky tropical coast, waves washing through the opening, clear blue-green water, green vegetation on top of the rock, bright sun. A tiny adult traveller in linen stands at a safe distance on the rocks for scale." + BOHO,
+  },
+  snorkelen: {
+    aspectRatio: "16:9",
+    prompt: "Split-level view half above and half below the water surface: above, a small green island and a simple wooden boat with cream canopy; below, an adult snorkeler with mask and fins floats over a healthy shallow coral reef with colourful hard corals and small fish, crystal clear water, sun rays." + BOHO,
+  },
+  scooter: {
+    aspectRatio: "16:9",
+    prompt: "An adult traveller in a linen shirt wearing a proper helmet rides a cream retro scooter without brand name along a narrow winding coastal road between coconut palms and a turquoise bay, a small white church in a village ahead, green hills, bright sunny afternoon." + BOHO,
+  },
+  vakantiehuis: {
+    aspectRatio: "16:9",
+    prompt: "A simple whitewashed island house with a tin roof and a shady front veranda with rattan chairs and a wooden table with fruit and coffee, a small flower garden with frangipani, clove trees and a glimpse of a turquoise bay beyond a quiet village path, morning sun. No people." + BOHO,
+  },
   dorp: {
     aspectRatio: "16:9",
     prompt: "A peaceful Moluccan coastal village street in morning sun: low whitewashed houses with tin roofs and small flower gardens, cloves drying on woven mats in front of a house, a simple white church tower, palms and breadfruit trees, a glimpse of a turquoise bay and a green island at the end of the street. No people.",

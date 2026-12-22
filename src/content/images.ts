@@ -39,6 +39,17 @@ export const imageMeta: Record<ImageName, { alt: string; focus?: string }> = {
   "banda-veranda": { alt: "Witte veranda met teakhouten stoelen en uitzicht over een haventje op een groene vulkaan" },
   "duikresort": { alt: "Houten steiger met een duikboot en duikflessen, met bungalows tussen de palmen op de achtergrond" },
   "strandhuisje": { alt: "Houten strandhuisje met veranda en hangmat op een wit strand onder palmen" },
+  "reizen-molukken": { alt: "Twee reizigers met linnen tassen stappen van een speedboot op een houten steiger bij een groen eiland op de Molukken" },
+  "vakantie-molukken": { alt: "Vrouw met strohoed loopt op blote voeten over een leeg wit strand onder palmen, met groene eilandjes aan de horizon" },
+  eilandhoppen: { alt: "Twee reizigers op het bankje van een houten boot met zonnedak, op weg naar een rij groene eilanden" },
+  "hotel-ambon": { alt: "Lichte hotelkamer met tweepersoonsbed en openslaande deuren naar een balkon met uitzicht over een baai en een kustplaats" },
+  "resort-zee": { alt: "Rij houten paalbungalows met rieten daken, verbonden door een vlonder boven helder groen water onder begroeide kalkrotsen" },
+  "villa-water": { alt: "Teakhouten terras van een villa op palen met daybed en een trapje naar helder turquoise water boven koraal" },
+  strandvakantie: { alt: "Twee strandstoelen en een franjeparasol op een lang, leeg wit strand met palmen aan turquoise water" },
+  "ambon-rotspoort": { alt: "Natuurlijke rotsboog van kalksteen in zee voor een rotsachtige, groene kust, met golven door de opening" },
+  snorkelen: { alt: "Snorkelaar zweeft boven een ondiep koraalrif vol vissen, met boven water een houten boot en een groen eilandje" },
+  scooter: { alt: "Reiziger met helm rijdt op een crèmekleurige scooter over een bochtige kustweg tussen palmen en een turquoise baai" },
+  vakantiehuis: { alt: "Wit eilandhuis met golfplaten dak en een veranda met rotan stoelen en ontbijt, in een tuin met frangipani bij de zee" },
   dorp: { alt: "Rustige dorpsstraat met witte huizen, kruidnagels die op matten drogen, een kerktoren en de zee aan het eind" },
 };
 
@@ -49,6 +60,6 @@ export function getImage(name: ImageName): ImageData {
 }
 
 export const imageSrc = (name: ImageName, width: number, format: "avif" | "webp" = "webp") =>
-  `/images/${name}-${imageManifest[name].hash}-${width}.${format}`;
+  `/images/${imageManifest[name].file}-${imageManifest[name].hash}-${width}.${format}`;
 
-export const ogImageSrc = (name: ImageName) => `/images/${name}-${imageManifest[name].hash}-og.jpg`;
+export const ogImageSrc = (name: ImageName) => `/images/${imageManifest[name].file}-${imageManifest[name].hash}-og.jpg`;

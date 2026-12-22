@@ -69,3 +69,6 @@ Eigen artikelen per zoekterm (reizen, vakantie, eilandhoppen, hotels, resorts, v
 
 ## Ronde 16
 Artikelen Ambon, snorkelen, scooter huren en vakantiehuis; koppen beginnen met het zoekwoord van de metaTitle. Linktest krijgt test.slow() (aantal pagina's gegroeid).
+
+## Ronde 17
+Elf nieuwe sfeerbeelden voor de zoekwoordartikelen; alle beeldbestanden hebben een beschrijvende Nederlandse naam (scripts/image-seo-names.mjs). Koppen: overflow-wrap en op smalle schermen afbreken, want "bezienswaardigheden" liep op 390 px buiten beeld (390 en 1440 bekeken).

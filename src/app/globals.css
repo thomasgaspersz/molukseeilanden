@@ -33,6 +33,13 @@
   h2,
   h3 {
     text-wrap: balance;
+    /* Lange woorden ("bezienswaardigheden") mogen niet buiten een smal scherm lopen. */
+    overflow-wrap: break-word;
+  }
+  @media (max-width: 40rem) {
+    h1 {
+      hyphens: auto;
+    }
   }
   :focus-visible {
     outline: 3px solid var(--color-ink);

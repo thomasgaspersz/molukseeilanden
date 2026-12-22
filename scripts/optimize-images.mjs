@@ -6,6 +6,7 @@ import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
+import { seoNames } from "./image-seo-names.mjs";
 
 const SRC = path.join(process.cwd(), "assets", "source");
 const OUT = path.join(process.cwd(), "public", "images");
@@ -19,6 +20,8 @@ const keep = new Set();
 
 async function processImage(file) {
   const name = path.parse(file).name;
+  const base = seoNames[name] ?? name; // zoekgerichte bestandsnaam, zie scripts/image-seo-names.mjs
+  if (!seoNames[name]) console.warn(`Let op: geen SEO-naam voor "${name}" in scripts/image-seo-names.mjs`);
   const input = await fs.readFile(path.join(SRC, file));
   const hash = crypto.createHash("sha1").update(input).digest("hex").slice(0, 8);
   const meta = await sharp(input).metadata();
@@ -30,7 +33,7 @@ async function processImage(file) {
       ["avif", { quality: 52, effort: 4 }],
       ["webp", { quality: 74, effort: 5 }],
     ]) {
-      const out = `${name}-${hash}-${w}.${fmt}`;
+      const out = `${base}-${hash}-${w}.${fmt}`;
       keep.add(out);
       try {
         await fs.access(path.join(OUT, out));
@@ -39,7 +42,7 @@ async function processImage(file) {
       await sharp(input).resize({ width: w }).toFormat(fmt, opts).toFile(path.join(OUT, out));
     }
   }
-  const og = `${name}-${hash}-og.jpg`;
+  const og = `${base}-${hash}-og.jpg`;
   keep.add(og);
   try {
     await fs.access(path.join(OUT, og));
@@ -51,6 +54,7 @@ async function processImage(file) {
   }
   const blur = await sharp(input).resize({ width: 24 }).webp({ quality: 40 }).toBuffer();
   manifest[name] = {
+    file: base,
     hash,
     width: meta.width,
     height: meta.height,

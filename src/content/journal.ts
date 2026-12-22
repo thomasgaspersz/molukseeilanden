@@ -23,7 +23,7 @@ export const articles: Article[] = [
     description: "Een vakantiehuis huren op de Molukken: waar je ze vindt, wat je kunt verwachten en waar je op let. Van een huis aan het strand tot een kamer bij een familie.",
     category: "Verblijven",
     intro: "Langer blijven, zelf koken, buren die gedag zeggen. Een eigen huis is de mooiste manier om op een eiland te wonen.",
-    image: "saparua",
+    image: "vakantiehuis",
     published: "2026-12-22",
     sections: [
       { heading: "Wat voor vakantiehuizen zijn er?", body: ["Een groot aanbod van vakantieparken of verhuurbedrijven is er niet. Je vindt vooral losse huizen van particulieren, vaak een eenvoudig huis in een dorp of een huisje aan het strand. Daarnaast zijn er villa's bij kleine resorts.", "Het meeste aanbod ligt rond Ambon en op de Kei-eilanden."] },
@@ -50,7 +50,7 @@ export const articles: Article[] = [
     description: "Scooter huren op de Molukken: welk rijbewijs je nodig hebt, hoe je huurt via je verblijf, waar je tankt en de mooiste routes op Ambon, Saparua, Kei en Ternate.",
     category: "Praktisch",
     intro: "Met de wind in je gezicht langs de kust, stoppen waar je wilt. Op de meeste eilanden is de scooter de fijnste manier om rond te rijden.",
-    image: "vervoer",
+    image: "scooter",
     published: "2026-12-22",
     sections: [
       { heading: "Welk rijbewijs heb je nodig?", body: ["Je hebt een internationaal rijbewijs nodig dat geldt voor motorfietsen, naast je Nederlandse rijbewijs. Zonder kan je reisverzekering weigeren te betalen bij een ongeluk.", "Vraag je verzekeraar vooraf of scooterrijden gedekt is, en tot welke cilinderinhoud."] },
@@ -79,7 +79,7 @@ export const articles: Article[] = [
     description: "Snorkelen op de Molukken: lavakoraal en Hatta bij Banda, de riffen van Nusalaut en Molana, de lagunes van Bair op Kei, Sulamadaha op Ternate en Dodola bij Morotai.",
     category: "Duiken",
     intro: "Je hebt geen duikbrevet nodig voor de onderwaterwereld van de Molukken. Een masker, een snorkel en een rustige zee zijn genoeg.",
-    image: "experiences",
+    image: "snorkelen",
     published: "2026-12-22",
     sections: [
       { heading: "Banda: Lava Flow en Hatta", body: ["In 1988 stroomde lava van de Gunung Api de zee in. Op die plek, Lava Flow, groeide het koraal opvallend snel terug, en het begint vlak onder het oppervlak.", "Bij Hatta loopt het rif af naar diep, blauw water, met grote scholen vis langs de rand. Slaap je op het eiland, dan snorkel je zo vanaf het strand."] },
@@ -108,7 +108,7 @@ export const articles: Article[] = [
     description: "Wat te doen op Ambon: de rotspoort Pintu Kota, het witte strand van Liang, rujak in Natsepa, de alen van Waai, Fort Amsterdam in Hila en muziek in de stad.",
     category: "Eilandleven",
     intro: "Ambon is meer dan het beginpunt van je reis. Neem een paar dagen voor de stad, de kust en de muziek.",
-    image: "ambon",
+    image: "ambon-rotspoort",
     published: "2026-12-22",
     sections: [
       { heading: "Ambon-stad en de muziek", body: ["Ambon staat bekend om zijn muziek. In 2019 werd de stad door UNESCO uitgeroepen tot City of Music. Vraag in je hotel of er die week ergens live gespeeld wordt, want vaak gebeurt dat gewoon in een café of kerk.", "In het centrum staat de Gong Perdamaian Dunia, een grote vredesgong uit 2009, naast het park met het standbeeld van Pattimura."] },
@@ -137,7 +137,7 @@ export const articles: Article[] = [
     description: "Een strandvakantie op de Molukken: het witte strand van Ngurbloat op Kei, strand en rif op Hatta, bungalows boven het water bij Ora en de zandbanken van Morotai.",
     category: "Stranden",
     intro: "Wit zand, warm water en geen ligbedden op een rij. Zo plan je een strandvakantie op de Molukken.",
-    image: "golden-hour",
+    image: "strandvakantie",
     published: "2026-12-22",
     sections: [
       { heading: "Kei: het lange witte strand", body: ["Voor een echte strandvakantie kies je de Kei-eilanden. Het strand van Ngurbloat loopt kilometers door, met zand zo fijn als poedersuiker. Je slaapt in een cottage of homestay vlak aan het water.", "Overdag vaar je naar de zandbank Ngurtafur of de lagunes van Bair. 's Avonds zakt de zon recht voor je in zee."] },
@@ -165,7 +165,7 @@ export const articles: Article[] = [
     description: "Villa's op de Molukken: de villa's op palen van Kusu Island Resort, waterbungalows bij Ora op Seram en private beach villa's rond Ambon. Waar je ze vindt en waar je op let.",
     category: "Verblijven",
     intro: "Een eigen terras boven het water, de zee onder je voeten. Echte villa's zijn hier zeldzaam, maar ze bestaan.",
-    image: "ontbijt",
+    image: "villa-water",
     published: "2026-12-22",
     sections: [
       { heading: "Wat is een villa op de Molukken?", body: ["Grote villa's met een eigen zwembad, zoals je ze elders in Indonesië vindt, zijn hier zeldzaam. Een villa is op de Molukken meestal een vrijstaande bungalow aan zee of op palen boven het water, bij een klein resort.", "Daardoor slaap je wel privé, maar eet je vaak samen met de andere gasten."] },
@@ -192,7 +192,7 @@ export const articles: Article[] = [
     description: "Eilandhoppen op de Molukken: vanaf Ambon met de boot naar Saparua, Seram en Banda, vanaf Ternate naar Tidore, Halmahera en Morotai. Met tips voor boten en vluchten.",
     category: "Routes",
     intro: "Met de speedboot naar het volgende eiland, de wind in je haar. Zo plan je het zonder stress.",
-    image: "boot",
+    image: "eilandhoppen",
     published: "2026-12-22",
     sections: [
       { heading: "Twee startpunten: Ambon en Ternate", body: ["In het zuiden begint je eilandhoppen op Ambon, in het noorden op Ternate. Tussen die twee gebieden reis je meestal met een vlucht. Kies dus eerst je gebied en hop daarna van eiland naar eiland."] },
@@ -218,7 +218,7 @@ export const articles: Article[] = [
     description: "Reizen naar de Molukken: hoe je er komt, welk visum je nodig hebt, hoe je tussen de eilanden reist, wanneer je gaat en waar je slaapt. Alles op een rij.",
     category: "Praktisch",
     intro: "Ver weg, een beetje avontuurlijk en elke reisdag waard. Zo bereid je een reis naar de Molukken voor.",
-    image: "banda",
+    image: "reizen-molukken",
     published: "2026-12-22",
     sections: [
       { heading: "Waar liggen de Molukken?", body: ["De Molukken liggen in het oosten van Indonesië, tussen Sulawesi en Nieuw-Guinea. Het zijn honderden eilanden, verdeeld over twee provincies: Maluku in het zuiden en Noord-Maluku in het noorden.", "Ambon is de toegangspoort tot het zuiden, met Banda, Saparua, Seram en de Kei-eilanden. Ternate is het startpunt voor het noorden, met Tidore, Halmahera en Morotai."] },
@@ -248,7 +248,7 @@ export const articles: Article[] = [
     description: "Een vakantie op de Molukken: witte stranden op Kei, duiken bij Banda, eilandhoppen vanaf Ambon of rust op Saparua. Zo kies je de vakantie die bij je past.",
     category: "Eilandleven",
     intro: "Strand, rif, vulkanen of vooral rust. Op de Molukken kies je je vakantie per eiland.",
-    image: "slow-mornings",
+    image: "vakantie-molukken",
     published: "2026-12-22",
     sections: [
       { heading: "Strandvakantie: Kei en Ora", body: ["Wil je vooral zwemmen en lezen? Op de Kei-eilanden loopt het witte strand van Ngurbloat kilometers door. Op Seram slaap je bij Ora in een bungalow boven het water.", "Hier draait de dag om het getij, een verse vis en de zon die in zee zakt."] },
@@ -277,7 +277,7 @@ export const articles: Article[] = [
     description: "Hotels op de Molukken per eiland: Swiss-Belhotel en Santika op Ambon, het Bela Hotel op Ternate, Grand Vilia op Kei en oude panden op Banda Neira.",
     category: "Verblijven",
     intro: "In de steden vind je gewone hotels, op de eilanden vooral kleine adressen. Dit zijn de bekendste per eiland.",
-    image: "slaapkamer",
+    image: "hotel-ambon",
     published: "2026-12-22",
     sections: [
       { heading: "Ambon", body: ["In Ambon-stad zijn Swiss-Belhotel Ambon en Hotel Santika Premiere Ambon de bekendste hotels. Zest Ambon, van dezelfde groep als Swiss-Belhotel, is eenvoudiger. Handig aan het begin en eind van je reis.", "Wil je liever aan zee slapen? The Natsepa Resort ligt buiten de stad, aan het strand van Natsepa."] },
@@ -304,7 +304,7 @@ export const articles: Article[] = [
     description: "Resorts op de Molukken: Ora Beach Resort op Seram, The Natsepa Resort op Ambon, Kusu Island en Weda bij Halmahera en Lotus Metita bij Morotai.",
     category: "Verblijven",
     intro: "Een bungalow boven het water, een steiger naar het rif en verder niets. Dit zijn de bekendste resorts.",
-    image: "strandclub",
+    image: "resort-zee",
     published: "2026-12-22",
     sections: [
       { heading: "Ora Beach Resort, Seram", body: ["Het bekendste resort van de Molukken. De houten bungalows op palen boven de groene baai staan op veel foto's van het eiland. Je komt er via de boot van Ambon naar Amahai en dan over land en water naar Ora.", "Het resort bestaat al lang. Lees daarom recente beoordelingen van gasten."] },
