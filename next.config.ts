@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
   // Eén canoniek domein: www en malukuislands.nl gaan permanent naar molukseeilanden.nl.
   async redirects() {
     return [
+      // Overzichtsartikel gesplitst in aparte pagina's voor hotels en resorts (22-12-2026).
+      { source: "/journal/hotels-resorts-molukken", destination: "/journal/hotels-molukken", permanent: true },
       {
         source: "/:path*",
         has: [{ type: "host", value: "(www\\.)?malukuislands\\.nl" }],

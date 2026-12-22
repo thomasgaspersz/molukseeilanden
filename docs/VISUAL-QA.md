@@ -63,3 +63,6 @@ Artikel over de Molukse rootsreis met sfeerbeeld van een dorpsstraat.
 
 ## Ronde 14
 SEO-titels op Molukken, reizen, vakantie, rondreis, hotels en resorts. Nieuw overzichtsartikel hotels en resorts; op /verblijven een regel met link eronder (1440 bekeken: rustig onder de kaarten).
+
+## Ronde 15
+Eigen artikelen per zoekterm (reizen, vakantie, eilandhoppen, hotels, resorts, villa's, strandvakantie); /verblijven linkt naar hotels, resorts en villa's. Overzichtsartikel hotels+resorts vervangen door hotels (308-doorverwijzing).
