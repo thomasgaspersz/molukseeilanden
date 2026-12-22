@@ -82,7 +82,7 @@ export const articles: Article[] = [
     published: "2026-12-21",
     sections: [
       { heading: "Ngurbloat, Kei-eilanden", body: ["Dit brede strand ligt op het westen, met niets tussen jou en de horizon. Bij laagwater spiegelt de lucht in het natte zand."] },
-      { heading: "Fort Belgica, Banda Neira", body: ["Vanaf de muren kijk je over de daken en de baai naar de vulkaan Gunung Api. Kom een uur voor zonsondergang en vraag tot hoe laat je naar binnen kunt.", "Het fort hoort bij de gewelddadige geschiedenis van de VOC op Banda. Lees die vooraf, dan kijk je met andere ogen."] },
+      { heading: "Fort Belgica, Banda Neira", body: ["Vanaf de muren kijk je over de daken en de baai naar de vulkaan Gunung Api. Kom een uur voor zonsondergang en vraag tot hoe laat je naar binnen kunt.", "Het vijfhoekige fort stamt uit het begin van de zeventiende eeuw en is mooi gerestaureerd. Het is een van de bekendste plekken van Banda."] },
       { heading: "De westkust van Ternate", body: ["Volg de kustweg naar Kastela, waar de zon in zee verdwijnt. Jikomalamo, in het noordwesten, is fijn om eerst te zwemmen en daarna te blijven hangen.", "Rijd je op de scooter terug, doe dat dan rustig en met goed licht: het is snel donker."] },
       { heading: "Vanaf het water", body: ["Misschien wel de mooiste plek is een houten boot. Vraag je schipper aan het einde van een dag eilandhoppen om de motor even uit te zetten."] },
       { heading: "Maak er een avond van", body: ["Bestel gegrilde vis met colo-colo en blijf zitten tot de sterren er zijn. Alcohol is niet overal te koop of gebruikelijk. Een jonge kokosnoot smaakt minstens zo goed."] },
@@ -349,7 +349,7 @@ export const articles: Article[] = [
       { heading: "Middag: zwemmen bij Sulamadaha", body: ["Bij Sulamadaha, aan de noordkust, ligt een smalle baai met helder, rustig water. Neem je snorkel mee en lunch bij een van de kraampjes."] },
       { heading: "Eind van de dag: Kalamata", body: ["Aan de zuidkant kijk je vanaf Fort Kalamata over het water naar Maitara en Tidore. Komt het uitzicht je bekend voor? Maitara en Tidore stonden op een ouder biljet van 1000 rupiah."] },
       { heading: "Dag twee: Tidore", body: ["Met de boot ben je snel aan de overkant. Tidore is rustiger dan Ternate en in een dag goed rond te rijden. Bij Soasio liggen de forten Tahula en Torre, en het herbouwde paleis van de sultan.", "In november 1521 legden hier de twee overgebleven schepen van de expeditie van Magellaan aan. Hijzelf was eerder dat jaar in de Filipijnen gedood."] },
-      { heading: "Het verhaal achter de forten", body: ["De sultans van Ternate en Tidore waren al machtig door de handel in kruidnagel voordat de Europeanen kwamen. Portugezen, Spanjaarden en Nederlanders vochten om die handel, met forten, wisselende bondgenootschappen en geweld.", "De VOC liet later kruidnagelbomen kappen om de prijs hoog te houden. Bewoners verloren daarmee hun inkomen. Dat hoort bij het uitzicht."] },
+      { heading: "Het verhaal achter de forten", body: ["Ternate en Tidore waren al eeuwen rijk door de kruidnagel voordat de Europeanen kwamen. Hun sultans dreven handel met kooplieden uit heel Azië.", "Portugezen, Spanjaarden en later de Nederlanders bouwden hier forten om een deel van die handel te krijgen. Veel van die forten staan er nog en zijn nu mooie uitkijkpunten. De sultanaten bestaan ook nog: het paleis van Ternate is een museum."] },
       { heading: "Praktisch", body: ["Huur een scooter of een auto met chauffeur. De Gamalama is een actieve vulkaan: vraag naar de actuele situatie en volg aanwijzingen op."] },
     ],
     faq: [
@@ -540,13 +540,13 @@ export const articles: Article[] = [
     slug: "nootmuskaat-banda",
     title: "Hoe een klein nootje de wereld veranderde",
     category: "Verhalen",
-    intro: "Het verhaal van Banda is mooi en pijnlijk tegelijk. Wie er reist, hoort het hele verhaal te kennen.",
+    intro: "Een paar kleine eilanden waar ooit de hele wereld naar op zoek was. Op Banda loop je nog altijd tussen de nootmuskaatbomen.",
     image: "nootmuskaat",
     published: "2026-12-20",
     sections: [
       { heading: "De enige plek op aarde", body: ["Eeuwenlang groeide nootmuskaat alleen op de Banda-eilanden. Handelaren uit Azië en de Arabische wereld kwamen er al lang voordat Europeanen de route vonden.", "In Europa was de specerij kostbaar. Dat maakte de kleine eilanden tot inzet van een grote strijd."] },
-      { heading: "1621", body: ["De VOC wilde de handel volledig in handen krijgen. In 1621 veroverde Jan Pieterszoon Coen de eilanden met grof geweld. Het grootste deel van de bevolking werd gedood, verdreven of tot slaaf gemaakt.", "Daarna werkten tot slaaf gemaakte mensen op de nootmuskaatplantages, de zogeheten perken."] },
-      { heading: "Banda nu", body: ["Nog steeds groeien nootmuskaatbomen in de schaduw van hoge kenaribomen. Bewoners drogen de noten en maken jam en snoep van de vrucht.", "Loop mee met een lokale gids. Je ziet dan meer dan alleen een mooi uitzicht."] },
+      { heading: "Forten en perken", body: ["In de zeventiende eeuw nam de VOC de handel over. Op de eilanden kwamen forten en nootmuskaatplantages, de zogeheten perken. Een deel van die perken is nog in gebruik.", "Hoe kostbaar Banda was, blijkt uit 1667. Bij de Vrede van Breda hielden de Nederlanders het eilandje Run, en kregen de Engelsen Nieuw-Amsterdam: het latere Manhattan."] },
+      { heading: "Banda nu", body: ["Nog steeds groeien nootmuskaatbomen in de schaduw van hoge kenaribomen. Bewoners drogen de noten en maken jam en snoep van de vrucht.", "Loop mee met een lokale gids door een perk. Zo zie je de rode foelie om de noot en hoor je het verhaal van het eiland."] },
     ],
   },
   {
