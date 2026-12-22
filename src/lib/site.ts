@@ -3,9 +3,9 @@ import type { Route } from "next";
 export const site = {
   name: "Molukseeilanden.nl",
   url: "https://molukseeilanden.nl",
-  title: "Molukse eilanden: verblijven, stranden en reistips | Molukseeilanden.nl",
+  title: "Molukken: reizen, vakantie en rondreizen | Molukseeilanden.nl",
   description:
-    "Ontdek de Molukse eilanden op jouw manier: bijzondere verblijven, witte stranden, kruideneilanden en praktische reisinformatie voor Ambon, Banda, Kei en meer.",
+    "Reizen naar de Molukken: rondreizen langs Ambon, Banda en Kei, vakantie aan witte stranden en de mooiste hotels en resorts. Met praktische tips voor je reis.",
   email: "hallo@molukseeilanden.nl",
   locale: "nl_NL",
 } as const;

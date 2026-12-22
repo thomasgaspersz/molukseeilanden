@@ -17,6 +17,35 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "hotels-resorts-molukken",
+    title: "Hotels en resorts op de Molukken: waar slaap je het mooist?",
+    metaTitle: "Hotels en resorts Molukken: de mooiste adressen",
+    description: "Hotels en resorts op de Molukken per eiland: Ora Beach Resort op Seram, strandhuisjes op Kei, oude panden op Banda Neira en duikresorts bij Ambon, Halmahera en Morotai.",
+    category: "Verblijven",
+    intro: "Grote hotelketens vind je hier nauwelijks. Wel bungalows boven het water, oude panden met een veranda en kleine resorts aan het rif.",
+    image: "banda-veranda",
+    published: "2026-12-22",
+    sections: [
+      { heading: "Wat voor hotels en resorts zijn er?", body: ["Op de Molukken slaap je klein. De meeste adressen hebben een handvol kamers of bungalows, vaak met de eigenaar zelf in de buurt. De bekendste resorts liggen aan zee of aan een rif, en zijn vooral op duikers gericht.", "Eenvoudig is normaal: warm water, airco en wifi zijn niet overal vanzelfsprekend. Daar staat tegenover dat je soms letterlijk vanaf je veranda de zee in loopt."] },
+      { heading: "Seram: Ora Beach Resort", body: ["Het bekendste resort van de Molukken. De houten bungalows op palen boven de groene baai staan op veel foto's van het eiland. In het dorp Saleman, waar de boot naar Ora vertrekt, zijn ook eenvoudige homestays.", "Je komt er via de boot van Ambon naar Amahai en dan over land naar Saleman. Reken op een hele reisdag."] },
+      { heading: "Kei: strandhuisjes bij Ngurbloat", body: ["Aan het lange witte strand van Ngurbloat liggen kleine cottages en homestays, zoals Coaster Cottages aan de rustige noordkant. Je loopt zo het zand op en kijkt 's avonds naar de zon die in zee zakt."] },
+      { heading: "Banda Neira: hotels in oude panden", body: ["Op Banda Neira slaap je in gerestaureerde panden met een veranda, zoals Cilu Bintang Estate, of aan het water met uitzicht op de vulkaan, zoals bij The Maulana. Wie het nog stiller wil, kiest een homestay op Hatta of Ai."] },
+      { heading: "Duikresorts bij Ambon, Halmahera en Morotai", body: ["Bij Laha op Ambon, vlak bij de luchthaven, liggen duikresorts aan de baai. Kusu Island Resort ligt op een eilandje bij Zuid-Halmahera en op Metita, bij Morotai, duik je bij rifhaaien en oude wrakken.", "Ook op Saparua zijn kleine duikadressen. Vraag daar altijd vooraf of ze open zijn."] },
+      { heading: "Zo boek je slim", body: ["Er zijn weinig kamers en veel adressen staan niet op de grote boekingssites. Boek op tijd, vaak gaat dat het snelst via WhatsApp of e-mail, en neem contant geld mee.", "Wij hebben geen band met deze adressen, nemen zelf geen boekingen aan en krijgen nergens provisie voor. Prijzen en beoordelingen noemen we niet: kijk daarvoor naar recente ervaringen van gasten. De foto is een sfeerbeeld."] },
+    ],
+    faq: [
+      { q: "Wat is het bekendste resort op de Molukken?", a: "Ora Beach Resort op Seram, met de bungalows op palen boven de baai. Lees recente beoordelingen, want het resort bestaat al lang." },
+      { q: "Zijn er luxe hotels op de Molukken?", a: "Weinig. Op Ambon vind je grotere stadshotels, op de andere eilanden vooral kleine resorts, guesthouses en homestays." },
+      { q: "Moet je hotels op de Molukken vooraf boeken?", a: "Ja, zeker voor de bekende adressen op Banda, Kei en bij Ora. Er zijn weinig kamers." },
+    ],
+    links: [
+      { label: "Ora Beach Resort en strandhuisjes op Kei", href: "/journal/strandverblijven-ora-kei" },
+      { label: "Slapen op Banda Neira", href: "/journal/slapen-banda-neira" },
+      { label: "Duikresorts op de Molukken", href: "/journal/duikresorts-molukken" },
+      { label: "Rondreis Molukken", href: "/journal/rondreis-molukken" },
+    ],
+  },
+  {
     slug: "mooiste-stranden-molukken",
     title: "De mooiste stranden van de Molukken",
     metaTitle: "De mooiste stranden van de Molukken",
@@ -443,8 +472,8 @@ export const articles: Article[] = [
   },
   {
     slug: "rondreis-molukken",
-    title: "Eilandhoppen op de Molukken: routes voor 2 en 3 weken",
-    metaTitle: "Rondreis Molukken: eilandhoppen in 2 of 3 weken",
+    title: "Rondreis Molukken: eilandhoppen in 2 of 3 weken",
+    metaTitle: "Rondreis Molukken: routes voor 2 en 3 weken",
     description: "Drie routes door de Molukken: twee weken Ambon, Banda en Saparua, drie weken met Seram of Kei, of juist het noorden. Met tips voor boten en speling.",
     category: "Routes",
     intro: "Minder eilanden, meer tijd. Drie routes die ruimte laten voor een gemiste boot en een extra duik.",
@@ -471,7 +500,7 @@ export const articles: Article[] = [
   {
     slug: "hoe-kom-je-op-de-molukken",
     title: "Hoe kom je op de Molukken? Van Schiphol naar Ambon",
-    metaTitle: "Vliegen naar de Molukken: zo kom je er",
+    metaTitle: "Reizen naar de Molukken: van Schiphol naar Ambon",
     description: "Er gaan geen rechtstreekse vluchten van Nederland naar Ambon. Lees hoe je via Jakarta of Makassar reist, hoe je verder vaart en welk visum je nodig hebt.",
     category: "Praktisch",
     intro: "Je bent al snel meer dan een etmaal onderweg. Met een slimme overstap begint je reis een stuk ontspannener.",
@@ -498,6 +527,7 @@ export const articles: Article[] = [
   {
     slug: "beste-reistijd-molukken",
     title: "Wanneer ga je? De beste reistijd voor de Molukken",
+    metaTitle: "Vakantie Molukken: de beste reistijd per gebied",
     category: "Praktisch",
     intro: "Terwijl het op Ambon regent, schijnt op een ander eiland misschien net de zon. De seizoenen verschillen hier per gebied.",
     image: "boot",

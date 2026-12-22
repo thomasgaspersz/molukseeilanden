@@ -1,11 +1,12 @@
+import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
 import { IdeaResults } from "@/components/search/IdeaResults";
 import { stays } from "@/content/ideas";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Verblijven op de Molukken",
-  description: "Van strandbungalow tot homestay: ontdek welk type verblijf bij jouw reis naar de Molukse eilanden past en op welk eiland je het vindt.",
+  title: "Hotels en resorts op de Molukken",
+  description: "Hotels, resorts en homestays op de Molukken: van strandbungalow tot duikresort. Ontdek welk verblijf bij je reis past en op welk eiland je het vindt.",
   path: "/verblijven",
   image: "verblijven",
 });
@@ -17,6 +18,13 @@ export default function Page() {
       <section id="resultaten" className="wrap pt-16 lg:pt-24" aria-labelledby="lijst-title">
         <h2 id="lijst-title" className="h2 mb-8">Hoe wil je slapen?</h2>
         <IdeaResults ideas={stays} prefix="verblijven" />
+        <p className="mt-10 max-w-2xl text-lg">
+          Op zoek naar een bekend adres? Lees{" "}
+          <Link className="font-bold underline underline-offset-4" href="/journal/hotels-resorts-molukken">
+            welke hotels en resorts er per eiland zijn
+          </Link>
+          , van Ora Beach Resort tot de duikresorts bij Ambon.
+        </p>
       </section>
     </>
   );

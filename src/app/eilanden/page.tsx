@@ -4,7 +4,7 @@ import { islands } from "@/content/islands";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Alle Molukse eilanden",
+  title: "Molukken: alle eilanden op een rij",
   description: "Ambon, Banda, Kei, Saparua, Seram, Ternate, Tidore, Halmahera en Morotai: ontdek welk Moluks eiland bij jou past.",
   path: "/eilanden",
   image: "morotai",

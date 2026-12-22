@@ -60,3 +60,6 @@ Drie artikelen over bekende adressen (Banda Neira, duikresorts, Ora en Kei) met 
 
 ## Ronde 13
 Artikel over de Molukse rootsreis met sfeerbeeld van een dorpsstraat.
+
+## Ronde 14
+SEO-titels op Molukken, reizen, vakantie, rondreis, hotels en resorts. Nieuw overzichtsartikel hotels en resorts; op /verblijven een regel met link eronder (1440 bekeken: rustig onder de kaarten).
