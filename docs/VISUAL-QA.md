@@ -66,3 +66,6 @@ SEO-titels op Molukken, reizen, vakantie, rondreis, hotels en resorts. Nieuw ove
 
 ## Ronde 15
 Eigen artikelen per zoekterm (reizen, vakantie, eilandhoppen, hotels, resorts, villa's, strandvakantie); /verblijven linkt naar hotels, resorts en villa's. Overzichtsartikel hotels+resorts vervangen door hotels (308-doorverwijzing).
+
+## Ronde 16
+Artikelen Ambon, snorkelen, scooter huren en vakantiehuis; koppen beginnen met het zoekwoord van de metaTitle. Linktest krijgt test.slow() (aantal pagina's gegroeid).

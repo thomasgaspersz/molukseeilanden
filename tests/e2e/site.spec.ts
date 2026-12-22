@@ -90,6 +90,7 @@ test("favorieten blijven bewaard na herladen", async ({ page }) => {
 });
 
 test("alle interne links werken", async ({ request }) => {
+  test.slow(); // haalt elke pagina en elke link op; groeit mee met het aantal artikelen
   const hrefs = new Set<string>();
   for (const path of routes) {
     const html = await (await request.get(path)).text();

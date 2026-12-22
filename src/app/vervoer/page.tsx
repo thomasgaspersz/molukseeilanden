@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { PageHero } from "@/components/layout/PageHero";
 import { IdeaResults } from "@/components/search/IdeaResults";
@@ -12,7 +13,15 @@ export const metadata = pageMetadata({
 });
 
 const tips: { title: string; text: ReactNode }[] = [
-  { title: "Controleer je rijbewijs", text: "Voor een scooter heb je een internationaal rijbewijs nodig dat geldt voor motorfietsen. Zonder kan je verzekering weigeren te betalen." },
+  {
+    title: "Controleer je rijbewijs",
+    text: (
+      <>
+        Voor een scooter heb je een internationaal rijbewijs nodig dat geldt voor motorfietsen. Zonder kan je verzekering weigeren te betalen. Lees ook{" "}
+        <Link className="font-bold underline underline-offset-4" href="/journal/scooter-huren-molukken">scooter huren op de Molukken</Link>.
+      </>
+    ),
+  },
   { title: "Plan speling", text: "Boten en kleine vluchten veranderen door het weer. Reis minstens een dag eerder terug naar Ambon of Ternate." },
   { title: "Neem contant geld mee", text: "Geldautomaten vind je vooral in de grotere plaatsen." },
   {
