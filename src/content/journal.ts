@@ -545,7 +545,7 @@ export const articles: Article[] = [
     published: "2026-12-20",
     sections: [
       { heading: "De enige plek op aarde", body: ["Eeuwenlang groeide nootmuskaat alleen op de Banda-eilanden. Handelaren uit Azië en de Arabische wereld kwamen er al lang voordat Europeanen de route vonden.", "In Europa was de specerij kostbaar. Dat maakte de kleine eilanden tot inzet van een grote strijd."] },
-      { heading: "Forten en perken", body: ["In de zeventiende eeuw nam de VOC de handel over. Op de eilanden kwamen forten en nootmuskaatplantages, de zogeheten perken. Een deel van die perken is nog in gebruik.", "Hoe kostbaar Banda was, blijkt uit 1667. Bij de Vrede van Breda hielden de Nederlanders het eilandje Run, en kregen de Engelsen Nieuw-Amsterdam: het latere Manhattan."] },
+      { heading: "Forten en perken", body: ["In 1621 veroverde de VOC onder leiding van Jan Pieterszoon Coen de eilanden, om de handel in nootmuskaat in handen te krijgen. Daarbij vielen veel slachtoffers en een groot deel van de oorspronkelijke bewoners vluchtte. Sommigen vonden een nieuw thuis op de Kei-eilanden: in Banda Eli spreekt men nog altijd Bandanees.", "Op Banda kwamen daarna forten en nootmuskaatplantages, de zogeheten perken. Een deel van die perken is nog in gebruik.", "Hoe kostbaar Banda was, blijkt uit 1667. Bij de Vrede van Breda hielden de Nederlanders het eilandje Run, en kregen de Engelsen Nieuw-Amsterdam: het latere Manhattan."] },
       { heading: "Banda nu", body: ["Nog steeds groeien nootmuskaatbomen in de schaduw van hoge kenaribomen. Bewoners drogen de noten en maken jam en snoep van de vrucht.", "Loop mee met een lokale gids door een perk. Zo zie je de rode foelie om de noot en hoor je het verhaal van het eiland."] },
     ],
   },
